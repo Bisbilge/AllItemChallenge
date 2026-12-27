@@ -35,6 +35,9 @@ public class DetailList : ScrollArea
 	readonly HashSet<string> _showAll = new();
 
 	bool _stats;
+#if DUMP
+	public bool ShowingStats => _stats;
+#endif
 	int _statsAge, _copied;
 
 	public DetailList(CodexUI ui, UIScrollbar bar) : base(bar) => _ui = ui;

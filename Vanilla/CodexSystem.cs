@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.IO;
 using System.Reflection;
 using AllItemChallenge.UI;
@@ -29,6 +30,9 @@ public class CodexSystem
 	ItemTracker _tracker;
 	PlayerFileData _file;
 	uint _lastTick;
+	/// <summary>Real time between drawn frames. The game's own value only covers its last update, which can be far shorter.</summary>
+	readonly Stopwatch _clock = Stopwatch.StartNew();
+	TimeSpan _lastDraw;
 	int _sinceSave, _lockedSlot = -1;
 	bool _keyWasDown, _failed;
 
@@ -46,7 +50,13 @@ public class CodexSystem
 		if (_failed)
 			return;
 		try {
+#if DUMP
+			long start = System.Diagnostics.Stopwatch.GetTimestamp();
+#endif
 			action();
+#if DUMP
+			VanillaTest.ModTime += (System.Diagnostics.Stopwatch.GetTimestamp() - start) * 1000.0 / System.Diagnostics.Stopwatch.Frequency;
+#endif
 		}
 		catch (Exception e) {
 			_failed = true;
@@ -68,13 +78,13 @@ public class CodexSystem
 		}
 		if (_tracker == null)
 			EnterWorld();
-		AddLayer();
 		HandleKey();
 
-		// The game raises the event twice per update.
+		// The game raises the event far more often than it updates.
 		if (Main.GameUpdateCount == _lastTick)
 			return;
 		_lastTick = Main.GameUpdateCount;
+		AddLayer();
 		if (_lockedSlot >= 0 && PlayerInput.ScrollWheelDelta != 0)
 			Main.LocalPlayer.selectedItemState.Select(_lockedSlot);
 		_lockedSlot = -1;
@@ -179,8 +189,12 @@ public class CodexSystem
 			return;
 		}
 		// Updated here because the mouse position is already in interface coordinates.
-		_interface.Update(Main.gameTimeCache);
+		TimeSpan now = _clock.Elapsed;
+		var time = new GameTime(now, now - _lastDraw);
+		_lastDraw = now;
+		_interface.Use();
+		_interface.Update(time);
 		if (_interface.CurrentState != null)
-			_interface.Draw(Main.spriteBatch, Main.gameTimeCache);
+			_interface.Draw(Main.spriteBatch, time);
 	}
 }

@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Microsoft.Win32;
@@ -29,6 +30,7 @@ static class Launcher
 			AppDomain.CurrentDomain.AssemblyResolve += Resolve;
 			_game = Assembly.LoadFrom(Path.Combine(folder, "Terraria.exe"));
 			PointContentTo(folder);
+			PreferFastGraphicsCard();
 			Start(args);
 			return 0;
 		}
@@ -77,6 +79,25 @@ static class Launcher
 		Type location = typeof(Microsoft.Xna.Framework.TitleContainer).Assembly.GetType("Microsoft.Xna.Framework.TitleLocation");
 		location.GetField("_titleLocation", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, folder);
 	}
+
+	/// <summary>
+	/// On laptops with two graphics cards the NVIDIA driver knows Terraria.exe by name, but not this program, and would leave
+	/// it on the slow one. A program that has the driver's library loaded gets the fast card. Nothing is changed in Windows.
+	/// </summary>
+	static void PreferFastGraphicsCard()
+	{
+#if DUMP
+		if (Environment.GetEnvironmentVariable("ITEMCODEX_SLOW") != null)
+			return;
+#endif
+		// Not there without an NVIDIA card, which is fine.
+		LoadLibraryEx("nvapi.dll", IntPtr.Zero, SearchSystem32);
+	}
+
+	const uint SearchSystem32 = 0x800;
+
+	[DllImport("kernel32.dll", CharSet = CharSet.Unicode)]
+	static extern IntPtr LoadLibraryEx(string file, IntPtr reserved, uint flags);
 
 	[MethodImpl(MethodImplOptions.NoInlining)]
 	static void Start(string[] args)

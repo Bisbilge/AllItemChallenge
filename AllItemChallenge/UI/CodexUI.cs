@@ -112,6 +112,21 @@ public class CodexUI : UIState
 	}
 
 #if DUMP
+	public List<(string Name, Vector2 At)> ClickTargets()
+	{
+		var targets = new List<(string, Vector2)>();
+		foreach (UIElement e in _panel.Children) {
+			Vector2 at = e.GetDimensions().Position(), middle = e.GetDimensions().Center();
+			if (e is StageList) targets.Add(("stage", at + new Vector2(60, 150)));
+			if (e is ItemGrid) targets.Add(("grid item", at + new Vector2(60, 60)));
+			if (e is DetailList) targets.Add(("detail row", at + new Vector2(60, 2 * 26 + 10)));
+			if (e is TextButton && !(at.X > _panel.GetInnerDimensions().ToRectangle().Right - 40)) targets.Add(("button", middle));
+		}
+		return targets.OrderBy(t => t.Item1 == "button").ToList();
+	}
+
+	public string State() => $"{SelectedStage}/{SelectedItem}/{_filter}/{Player.Version}/{_details.ShowingStats}";
+
 	public int SearchCount(string text)
 	{
 		_search.Set(text);

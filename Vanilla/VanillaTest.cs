@@ -78,8 +78,98 @@ static class VanillaTest
 		WorldGen.playWorld();
 	}
 
+	// ---- Clicks and speed (ITEMCODEX_PLAY) ----
+
+	static readonly bool Play = Environment.GetEnvironmentVariable("ITEMCODEX_PLAY") != null;
+	static readonly System.Diagnostics.Stopwatch Clock = new();
+	static int _clickStep, _clickTick, _draws, _ticks;
+	static Vector2? _mouse;
+	static bool _press, _inputHooked;
+	public static double ModTime;
+
+	/// <summary>Stands in for the mouse right after the game has read its input, before anything uses it.</summary>
+	static void FakeMouse()
+	{
+		_ticks++;
+		if (_mouse is not Vector2 at)
+			return;
+		const System.Reflection.BindingFlags hidden = System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic;
+		foreach (var (axis, value) in new[] { ("X", (int)(at.X * Main.UIScale)), ("Y", (int)(at.Y * Main.UIScale)) })
+			typeof(Terraria.GameInput.PlayerInput).GetField("_originalMouse" + axis, hidden).SetValue(null, value);
+		Main.mouseLeft = _press;
+		Terraria.GameInput.PlayerInput.Triggers.Current.MouseLeft = _press;
+	}
+
+	static void Measure(string name)
+	{
+		double seconds = Clock.Elapsed.TotalSeconds;
+		Log($"{name}: {_draws / seconds:0} draws/s, {_ticks / seconds:0} updates/s, mod {ModTime / Math.Max(1, _draws):0.00} ms per frame");
+		Reset();
+	}
+
+	static void Reset()
+	{
+		_draws = _ticks = 0;
+		ModTime = 0;
+		Clock.Restart();
+	}
+
+	static void PlayTest()
+	{
+		CodexSystem system = CodexSystem.Instance;
+		if (!_inputHooked) {
+			_inputHooked = true;
+			Main.OnTickForInternalCodeOnly += FakeMouse;
+			Log($"gpu={Main.instance.GraphicsDevice.Adapter.Description} profile={Main.instance.GraphicsDevice.GraphicsProfile} frameskip={Main.FrameSkipMode} scale={Main.UIScale} active={Main.instance.IsActive}");
+			Reset();
+		}
+		_draws++;
+		if (_clickStep == 0 && Clock.Elapsed.TotalSeconds > 4) {
+			Reset();
+			_clickStep = 1;
+		}
+		else if (_clickStep == 1 && Clock.Elapsed.TotalSeconds > 6) {
+			Measure("window closed");
+			system.Toggle(0);
+			_clickStep = 2;
+		}
+		else if (_clickStep == 2 && Clock.Elapsed.TotalSeconds > 6) {
+			Measure("window open");
+			_clickStep = 3;
+			_clickTick = 0;
+		}
+		else if (_clickStep >= 3) {
+			var targets = system._ui.ClickTargets();
+			int index = _clickStep - 3;
+			if (index >= targets.Count) {
+				_mouse = null;
+				Capture("clicks");
+				File.WriteAllText(Folder + "/done.txt", "ok");
+				_clickStep = -1;
+				return;
+			}
+			_clickTick++;
+			_mouse = targets[index].At;
+			_press = _clickTick is >= 8 and < 13;
+			if (_clickTick == 7)
+				_before = system._ui.State();
+			if (_clickTick == 18) {
+				string after = system._ui.State();
+				Log($"click {targets[index].Name}: {(after != _before ? "ok" : "NOTHING")}  {_before} -> {after}  using={Main.LocalPlayer.UsingOrReusingItem} ui={Main.LocalPlayer.mouseInterface}");
+				_clickTick = 0;
+				_clickStep++;
+			}
+		}
+	}
+
+	static string _before;
+
 	static void World()
 	{
+		if (Play) {
+			PlayTest();
+			return;
+		}
 		_frame++;
 		Player player = Main.LocalPlayer;
 		CodexSystem system = CodexSystem.Instance;
