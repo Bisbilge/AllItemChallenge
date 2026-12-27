@@ -1,0 +1,8 @@
+# Build output. obj also holds libraries taken from Terraria.exe, which must not be shared.
+bin/
+obj/
+dist/
+.vs/
+*.user
+# Empty leftover of the old name
+ItemCodex/

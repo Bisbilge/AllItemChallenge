@@ -1,0 +1,273 @@
+EN: {
+	PreBoss: Pre-Boss
+	OtherStage: Other / Modded
+	NewItem: New Item Found!
+	AndMore: (+{0} more)
+	AllItems: All items
+	Search: Search items...
+	FilterAll: Show: all
+	FilterMissing: Show: missing
+	FilterFound: Show: found
+	Back: < Back
+	Nothing: No items here.
+	Help1: Click an item to see where it comes from.
+	Help2: Right click an item to mark it by hand.
+	Help3: Items are marked automatically once you own them.
+	Help4: Hover any item in game and press K (or the key you set) to jump to it.
+	StageLine: Available from: {0}
+	Estimated: (estimated)
+	IsFound: Found (click to unmark)
+	IsMissing: Not found yet (click to mark)
+	Sources: How to get it
+	OnlyCrafted: Only by crafting
+	SeeWiki: No source data; see the Terraria wiki
+	SeedOnly: special seed
+	CraftTree: Crafting tree
+	UsedIn: Used in {0} recipes
+	ShowMore: + show {0} more
+	ByHand: By hand
+	Station: At: {0}
+	RecipeNumber: recipe {0}/{1}
+	NextRecipe: Click for the next recipe
+	Altar: Demon / Crimson Altar
+	AnyEnemy: any enemy
+
+	Stats: {
+		Title: Statistics
+		Copy: Copy as text (to share)
+		Copied: Copied! Paste it anywhere with Ctrl+V.
+		Percent: "{0}%"
+		Duration: "{0} h {1} min"
+		DistanceValue: "{0} blocks ({1} km)"
+		Items: Items found
+		PlayTime: Play time
+		Deaths: Deaths
+		PvpDeaths: Deaths to players
+		AnglerQuests: Angler quests
+		Tracked: Counted since the mod was added
+		TrackedTime: Time counted
+		Blocks: Blocks broken
+		Plants: Plants and pots broken
+		Enemies: Enemies killed
+		Bosses: Bosses beaten
+		Critters: Critters killed
+		Picked: Items picked up
+		Crafted: Items crafted
+		Distance: Distance travelled
+		TopBosses: Bosses beaten
+		TopEnemies: Most killed enemies
+		TopBlocks: Most broken blocks
+		Progress: Items by boss stage
+	}
+
+	Near: {
+		Water: Near water
+		Honey: Near honey
+		Lava: Near lava
+		Snow: In the snow biome
+		Graveyard: In a graveyard
+		TorchGod: Torch God's Favor
+	}
+
+	Settings: {
+		Language: "Language: English (click for Türkçe)"
+		MessageOn: "New item message: on (click to turn off)"
+		MessageOff: "New item message: off (click to turn on)"
+		Key: "Open/close key: {0}"
+	}
+
+	Kind: {
+		Drop: Drop: {0}
+		Container: Inside: {0}
+		Shop: Sold by {0}
+		Chest: Found in: {0}
+		TreeShake: Shake: {0}
+		Catch: Catch: {0}
+		Banner: Kill {1}x {0}
+		Shimmer: Shimmer: {0}
+		Fishing: Fishing
+		Angler: Angler quest reward
+		Wiki: Wiki
+	}
+
+	Natural: {
+		Mine: Mined / dug up
+		Gather: Gathered in the world
+		Chop: Chopped from trees
+		Plant: Harvested from plants
+		Furniture: Found placed in the world
+		Dungeon: Found in the Dungeon
+		Underworld: Found in Underworld ruins
+		Temple: Found in the Jungle Temple
+		Cabin: Underground cabins or Underworld ruins
+		DevSet: Rare bonus from hardmode boss bags
+		SkyIsland: Found on floating islands
+		Orb: Shadow Orb / Crimson Heart
+		Bucket: Fill an Empty Bucket
+		Sky: Falls from the sky at night
+		Extract: Extractinator
+		Pots: Breaking pots
+		Meteorite: Meteorite crash site
+		MusicBox: Recorded with a Music Box
+		Death: Dropped when a player dies
+		DyeTrader: Dye Trader, for strange plants
+		Pickup: Temporary pickup from enemies
+		Coins: Enemies, pots and chests
+		Statue: Found underground
+		NpcGift: Given by an NPC
+		Event: Event reward
+	}
+}
+
+TR: {
+	PreBoss: Boss Öncesi
+	OtherStage: Diğer / Modlu
+	NewItem: Yeni Item Bulundu!
+	AndMore: (+{0} tane daha)
+	AllItems: Tüm itemler
+	Search: Item ara...
+	FilterAll: Göster: hepsi
+	FilterMissing: Göster: eksikler
+	FilterFound: Göster: bulunanlar
+	Back: < Geri
+	Nothing: Burada item yok.
+	Help1: Nereden geldiğini görmek için bir iteme tıkla.
+	Help2: Sağ tık, itemi elle işaretler.
+	Help3: Bir iteme sahip olunca otomatik işaretlenir.
+	Help4: Oyunda bir itemin üstündeyken K tuşuna (ya da seçtiğin tuşa) basarsan o item açılır.
+	StageLine: Elde edilebildiği aşama: {0}
+	Estimated: (tahmini)
+	IsFound: Bulundu (kaldırmak için tıkla)
+	IsMissing: Henüz bulunmadı (işaretlemek için tıkla)
+	Sources: Nasıl elde edilir
+	OnlyCrafted: Sadece üretilerek
+	SeeWiki: Kaynak bilgisi yok; Terraria wiki'ye bak
+	SeedOnly: özel seed
+	CraftTree: Üretim ağacı
+	UsedIn: "{0} tarifte kullanılıyor"
+	ShowMore: + {0} tane daha göster
+	ByHand: Elde üretilir
+	Station: Yer: {0}
+	RecipeNumber: tarif {0}/{1}
+	NextRecipe: Sonraki tarif için tıkla
+	Altar: Demon / Crimson Altar
+	AnyEnemy: herhangi bir düşman
+
+	Stats: {
+		Title: İstatistikler
+		Copy: Metin olarak kopyala (paylaşmak için)
+		Copied: Kopyalandı! Ctrl+V ile istediğin yere yapıştır.
+		Percent: "%{0}"
+		Duration: "{0} sa {1} dk"
+		DistanceValue: "{0} blok ({1} km)"
+		Items: Bulunan item
+		PlayTime: Oynama süresi
+		Deaths: Ölüm sayısı
+		PvpDeaths: Oyunculara karşı ölüm
+		AnglerQuests: Angler görevi
+		Tracked: Mod eklendiğinden beri sayılan
+		TrackedTime: Sayılan süre
+		Blocks: Kırılan blok
+		Plants: Kırılan bitki ve çömlek
+		Enemies: Kesilen düşman
+		Bosses: Yenilen boss
+		Critters: Öldürülen küçük hayvan
+		Picked: Toplanan item
+		Crafted: Üretilen item
+		Distance: Gidilen yol
+		TopBosses: Yenilen bosslar
+		TopEnemies: En çok kesilen düşmanlar
+		TopBlocks: En çok kırılan bloklar
+		Progress: Boss aşamasına göre itemler
+	}
+
+	Near: {
+		Water: Su yanında
+		Honey: Bal yanında
+		Lava: Lav yanında
+		Snow: Kar biomunda
+		Graveyard: Mezarlıkta
+		TorchGod: Torch God's Favor
+	}
+
+	Settings: {
+		Language: "Dil: Türkçe (English için tıkla)"
+		MessageOn: "Yeni item bildirimi: açık (kapatmak için tıkla)"
+		MessageOff: "Yeni item bildirimi: kapalı (açmak için tıkla)"
+		Key: "Açma/kapama tuşu: {0}"
+	}
+
+	Kind: {
+		Drop: Düşüren: {0}
+		Container: İçinden çıkar: {0}
+		Shop: Satan: {0}
+		Chest: Bulunduğu yer: {0}
+		TreeShake: Ağaç sallama: {0}
+		Catch: Yakala: {0}
+		Banner: "{1} adet {0} öldür"
+		Shimmer: Shimmer: {0}
+		Fishing: Balık tutma
+		Angler: Angler görev ödülü
+		Wiki: Wiki
+	}
+
+	Natural: {
+		Mine: Kazılarak çıkarılır
+		Gather: Dünyada toplanır
+		Chop: Ağaç kesilerek
+		Plant: Bitkilerden toplanır
+		Furniture: Dünyada yerleşik bulunur
+		Dungeon: Dungeon içinde bulunur
+		Underworld: Underworld harabelerinde bulunur
+		Temple: Jungle Temple içinde bulunur
+		Cabin: Yeraltı kulübeleri ya da Underworld harabeleri
+		DevSet: Hardmode boss çantalarından nadir ödül
+		SkyIsland: Uçan adalarda bulunur
+		Orb: Shadow Orb / Crimson Heart kırılınca
+		Bucket: Boş kova doldurularak
+		Sky: Gece gökten düşer
+		Extract: Extractinator ile
+		Pots: Çömlek kırarak
+		Meteorite: Meteor düşen yerde
+		MusicBox: Music Box ile kaydedilir
+		Death: Oyuncu ölünce düşer
+		DyeTrader: Dye Trader, garip bitki karşılığı
+		Pickup: Düşmanlardan anlık düşer
+		Coins: Düşman, çömlek ve sandıklardan
+		Statue: Yeraltında bulunur
+		NpcGift: Bir NPC verir
+		Event: Etkinlik ödülü
+	}
+}
+
+Keybinds.OpenCodex.DisplayName: Open item list
+
+Configs: {
+	CodexConfig: {
+		DisplayName: All Item Challenge
+
+		Language: {
+			Label: Language / Dil
+			Tooltip: Language of the mod's window. Item names follow the game's language.
+		}
+
+		NewItemMessage: {
+			Label: New item message / Yeni item bildirimi
+			Tooltip: Show a message and play the achievement sound when you find a new item.
+		}
+	}
+
+	CodexLanguage: {
+		Tooltip: ""
+
+		English: {
+			Label: English
+			Tooltip: ""
+		}
+
+		Turkish: {
+			Label: Türkçe
+			Tooltip: ""
+		}
+	}
+}

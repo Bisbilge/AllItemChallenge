@@ -1,0 +1,315 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Terraria;
+using Terraria.GameContent;
+using Terraria.GameContent.UI.Elements;
+using Terraria.ID;
+using Terraria.UI;
+
+namespace AllItemChallenge.UI;
+
+public enum FoundFilter { All, Missing, Found }
+
+public class CodexUI : UIState
+{
+	// Column edges as fractions of the panel, so that small windows keep all three columns usable.
+	const float GridStart = 0.23f, DetailStart = 0.6f, HeaderHeight = 44f;
+
+	readonly CodexSystem _system;
+	readonly Stack<int> _history = new();
+	UIPanel _panel;
+	ItemGrid _grid;
+	DetailList _details;
+	SearchBox _search;
+	FoundFilter _filter;
+	int _version = -1;
+
+	/// <summary>Selected stage, or null for all of them.</summary>
+	public Stage? SelectedStage { get; private set; } = Stage.PreBoss;
+	public int SelectedItem { get; private set; }
+	public List<ItemEntry> Visible { get; private set; } = new();
+	public readonly int[] FoundPerStage = new int[Stages.Count], TotalPerStage = new int[Stages.Count];
+
+	public static ItemTracker Player => ItemTracker.Current;
+
+	public CodexUI(CodexSystem system) => _system = system;
+
+	public override void OnInitialize()
+	{
+		_panel = new UIPanel { HAlign = 0.5f, VAlign = 0.5f, BackgroundColor = new Color(33, 43, 79) * 0.95f };
+		_panel.Width.Set(-40, 1f);
+		_panel.MaxWidth.Set(1300, 0f);
+		_panel.Height.Set(-60, 1f);
+		_panel.MaxHeight.Set(820, 0f);
+		_panel.SetPadding(10);
+		Append(_panel);
+
+		_search = new SearchBox(() => {
+			if (_search.Text.Length > 0)
+				SelectedStage = null;
+			Refresh(true);
+		});
+		Place(_search, GridStart, 0.2f, 0);
+		Place(new TextButton(() => Loc.T("Filter" + _filter), () => {
+			_filter = (FoundFilter)(((int)_filter + 1) % 3);
+			Refresh(true);
+		}), GridStart + 0.2f, DetailStart - GridStart - 0.2f, 0);
+		Place(new TextButton(() => Loc.T("Back"), Back), DetailStart, 0.12f, 0);
+		Place(new TextButton(() => Loc.T("Stats.Title"), ShowStats), DetailStart + 0.12f, 0.15f, 0);
+
+		var close = new TextButton(() => "X", _system.Close);
+		Place(close, 1f, 0f, 0);
+		close.Left.Set(-32, 1f);
+		close.Width.Set(32, 0f);
+
+		Place(new StageList(this), 0f, GridStart, HeaderHeight);
+		_grid = new ItemGrid(this, AddScrollbar(DetailStart));
+		Place(_grid, GridStart, DetailStart - GridStart, HeaderHeight, 24);
+		_details = new DetailList(this, AddScrollbar(1f));
+		Place(_details, DetailStart, 1f - DetailStart, HeaderHeight, 24);
+	}
+
+	/// <summary>Places an element in a column; anything below the header fills the remaining height.</summary>
+	void Place(UIElement element, float left, float width, float top, float reserved = 0f)
+	{
+		element.Left.Set(0f, left);
+		element.Width.Set(-10f - reserved, width);
+		element.Top.Set(top, 0f);
+		if (top > 0f)
+			element.Height.Set(-top, 1f);
+		else
+			element.Height.Set(32f, 0f);
+		_panel.Append(element);
+	}
+
+	UIScrollbar AddScrollbar(float columnEnd)
+	{
+		var bar = new UIScrollbar();
+		bar.Left.Set(columnEnd == 1f ? -20f : -30f, columnEnd);
+		bar.Top.Set(HeaderHeight + 6, 0f);
+		bar.Height.Set(-HeaderHeight - 12, 1f);
+		_panel.Append(bar);
+		return bar;
+	}
+
+	public override void OnDeactivate() => _search?.Unfocus();
+
+	public void SelectStage(Stage? stage)
+	{
+		SelectedStage = stage;
+		Refresh(true);
+	}
+
+	/// <summary>Shows an item's details and remembers the previous one for the back button.</summary>
+	public void Navigate(int type)
+	{
+		if (SelectedItem > 0 && type != SelectedItem)
+			_history.Push(SelectedItem);
+		Select(type);
+	}
+
+#if DUMP
+	public int SearchCount(string text)
+	{
+		_search.Set(text);
+		return Visible.Count;
+	}
+#endif
+
+	public void ShowStats() => _details.ShowStats();
+
+	void Back()
+	{
+		if (_history.TryPop(out int type))
+			Select(type);
+	}
+
+	void Select(int type)
+	{
+		SelectedItem = type;
+		_details.Rebuild(true);
+	}
+
+	/// <summary>Navigates to an item and brings it into view in the grid.</summary>
+	public void ShowItem(int type)
+	{
+		type = NaturalSources.Canonical(type);
+		Navigate(type);
+		if (Visible.All(e => e.Type != type)) {
+			_filter = FoundFilter.All;
+			_search.Clear();
+			SelectedStage = CodexDatabase.Get(type).Stage;
+			Refresh(true);
+		}
+		_grid.Reveal(type);
+	}
+
+	void Refresh(bool resetScroll)
+	{
+		_version = Player.Version;
+		Array.Clear(FoundPerStage, 0, Stages.Count);
+		Array.Clear(TotalPerStage, 0, Stages.Count);
+		Visible = new();
+		foreach (ItemEntry entry in CodexDatabase.Tracked) {
+			bool found = Player.Found.Contains(entry.Type);
+			TotalPerStage[(int)entry.Stage]++;
+			if (found)
+				FoundPerStage[(int)entry.Stage]++;
+			if (SelectedStage is Stage stage && entry.Stage != stage)
+				continue;
+			if (_filter == FoundFilter.Found && !found || _filter == FoundFilter.Missing && found)
+				continue;
+			if (_search.Text.Length > 0 && !Lang.GetItemNameValue(entry.Type).Contains(_search.Text.Trim(), StringComparison.OrdinalIgnoreCase))
+				continue;
+			Visible.Add(entry);
+		}
+		if (resetScroll)
+			_grid.ScrollToTop();
+		_details.Rebuild(false);
+	}
+
+	public override void Update(GameTime gameTime)
+	{
+		if (_version != Player.Version)
+			Refresh(false);
+		_details.RefreshStats();
+		base.Update(gameTime);
+		if (_panel.ContainsPoint(UserInterface.ActiveInstance.MousePosition)) {
+			Main.LocalPlayer.mouseInterface = true;
+			CodexSystem.LockScroll();
+		}
+	}
+
+	protected override void DrawChildren(SpriteBatch sb)
+	{
+		base.DrawChildren(sb);
+		CalculatedStyle area = _panel.GetInnerDimensions();
+		int found = FoundPerStage.Sum(), total = Math.Max(1, TotalPerStage.Sum());
+		string title = $"All Item Challenge  {found}/{total}";
+		float width = area.Width * GridStart - 14, scale = MathHelper.Clamp(width / Render.TextWidth(title, 1f), 0.6f, 0.95f);
+		Render.Text(sb, Render.Fit(title, width, scale), area.X + 4, area.Y + 16, new Color(255, 220, 90), scale);
+	}
+}
+
+/// <summary>Left column: the bosses in progression order with their completion.</summary>
+public class StageList : UIElement
+{
+	readonly CodexUI _ui;
+
+	public StageList(CodexUI ui) => _ui = ui;
+
+	// Row 0 is "all items"; the last stage only appears when it has anything in it.
+	int Rows => 1 + Stages.Count - (_ui.TotalPerStage[(int)Stage.Other] == 0 ? 1 : 0);
+	float RowHeight => Math.Min(38f, GetDimensions().Height / Rows);
+
+	int RowAt(Vector2 mouse) => (int)((mouse.Y - GetDimensions().Y) / RowHeight);
+
+	public override void LeftClick(UIMouseEvent evt)
+	{
+		base.LeftClick(evt);
+		int row = RowAt(evt.MousePosition);
+		if (row >= 0 && row < Rows)
+			_ui.SelectStage(row == 0 ? null : (Stage)(row - 1));
+	}
+
+	protected override void DrawSelf(SpriteBatch sb)
+	{
+		CalculatedStyle area = GetDimensions();
+		int hovered = IsMouseHovering ? RowAt(UserInterface.ActiveInstance.MousePosition) : -1;
+		for (int row = 0; row < Rows; row++) {
+			Stage? stage = row == 0 ? null : (Stage)(row - 1);
+			var box = new Rectangle((int)area.X, (int)(area.Y + row * RowHeight), (int)area.Width, (int)RowHeight - 2);
+			int found = stage is Stage s ? _ui.FoundPerStage[(int)s] : _ui.FoundPerStage.Sum();
+			int total = stage is Stage t ? _ui.TotalPerStage[(int)t] : _ui.TotalPerStage.Sum();
+
+			Render.Box(sb, box, Color.Black * 0.25f);
+			if (total > 0)
+				Render.Box(sb, new Rectangle(box.X, box.Y, (int)(box.Width * (long)found / total), box.Height), new Color(70, 160, 90) * 0.4f);
+			if (_ui.SelectedStage == stage)
+				Render.Box(sb, box, Render.Selected);
+			else if (row == hovered)
+				Render.Box(sb, box, Render.Hover);
+
+			int head = stage is Stage b && Stages.IconNpc[(int)b] > 0 ? NPCID.Sets.BossHeadTextures[Stages.IconNpc[(int)b]] : -1;
+			if (head >= 0) {
+				Texture2D texture = TextureAssets.NpcHeadBoss[head].Value;
+				float scale = Math.Min(1f, (box.Height - 2f) / Math.Max(texture.Width, texture.Height));
+				sb.Draw(texture, new Vector2(box.X + 16, box.Center.Y), null, Color.White, 0f, texture.Size() / 2f, scale, SpriteEffects.None, 0f);
+			}
+			string count = $"{found}/{total}";
+			float countWidth = Render.TextWidth(count, 0.75f);
+			string name = stage is Stage n ? Loc.StageName(n) : Loc.T("AllItems");
+			Render.Text(sb, Render.Fit(name, box.Width - 44 - countWidth, 0.8f), box.X + 34, box.Center.Y, Color.White, 0.8f);
+			Render.Text(sb, count, box.Right - 4 - countWidth, box.Center.Y, total > 0 && found == total ? Color.LightGreen : Color.LightGray, 0.75f);
+		}
+	}
+}
+
+/// <summary>Middle column: item icons. Left click selects, right click toggles the found mark.</summary>
+public class ItemGrid : ScrollArea
+{
+	const int Cell = 44;
+	readonly CodexUI _ui;
+
+	public ItemGrid(CodexUI ui, UIScrollbar bar) : base(bar) => _ui = ui;
+
+	int Columns => Math.Max(1, (int)GetDimensions().Width / Cell);
+	protected override int RowHeight => Cell;
+	protected override int RowCount => (_ui.Visible.Count + Columns - 1) / Columns;
+
+	public void Reveal(int type)
+	{
+		int index = _ui.Visible.FindIndex(e => e.Type == type);
+		if (index >= 0)
+			ScrollToRow(index / Columns);
+	}
+
+	int IndexAt(Vector2? local)
+	{
+		if (local is not Vector2 mouse || mouse.X >= Columns * Cell || mouse.Y >= VisibleRows * Cell)
+			return -1;
+		int index = (FirstRow + (int)mouse.Y / Cell) * Columns + (int)mouse.X / Cell;
+		return index < _ui.Visible.Count ? index : -1;
+	}
+
+	public override void LeftClick(UIMouseEvent evt)
+	{
+		base.LeftClick(evt);
+		int index = IndexAt(LocalMouse);
+		if (index >= 0)
+			_ui.Navigate(_ui.Visible[index].Type);
+	}
+
+	public override void RightClick(UIMouseEvent evt)
+	{
+		base.RightClick(evt);
+		int index = IndexAt(LocalMouse);
+		if (index >= 0)
+			CodexUI.Player.ToggleFound(_ui.Visible[index].Type);
+	}
+
+	protected override void DrawSelf(SpriteBatch sb)
+	{
+		CalculatedStyle area = GetDimensions();
+		int hovered = IndexAt(LocalMouse), columns = Columns, first = FirstRow * columns;
+		int last = Math.Min(_ui.Visible.Count, first + VisibleRows * columns);
+		for (int i = first; i < last; i++) {
+			int type = _ui.Visible[i].Type;
+			bool found = CodexUI.Player.Found.Contains(type);
+			var cell = new Rectangle((int)area.X + (i - first) % columns * Cell, (int)area.Y + (i - first) / columns * Cell, Cell - 3, Cell - 3);
+			Render.Box(sb, cell, found ? new Color(50, 120, 70) * 0.75f : Color.Black * 0.35f);
+			if (type == _ui.SelectedItem)
+				Render.Box(sb, cell, Render.Selected);
+			if (i == hovered)
+				Render.Box(sb, cell, Render.Hover);
+			Render.ItemIcon(sb, type, cell.Center.ToVector2(), 32, found ? Color.White : Color.White * 0.55f);
+		}
+		if (_ui.Visible.Count == 0)
+			Render.Text(sb, Loc.T("Nothing"), area.X + 8, area.Y + 20, Color.Gray, 0.9f);
+		if (hovered >= 0)
+			Render.ShowItemTooltip(_ui.Visible[hovered].Type);
+	}
+}

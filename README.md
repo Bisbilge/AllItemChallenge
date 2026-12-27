@@ -1,0 +1,50 @@
+# All Item Challenge
+
+A collection guide for Terraria that lists every item in boss order and shows where each one comes from and its crafting tree. By **bisbilge**.
+
+| Version | For | Items |
+| --- | --- | --- |
+| **tModLoader** (`AllItemChallenge/`) | tModLoader, based on Terraria 1.4.4.9 | 5389 |
+| **Vanilla** (`Vanilla/`) | plain Terraria 1.4.5 and later, Windows (built against 1.4.6.2) | 6117 |
+
+- **K**: open/close the window. Press it while hovering an item to jump to that item.
+- **Left click**: details. **Right click**: toggle the found mark by hand.
+- Items you own are marked automatically. A "New Item Found!" message with the achievement sound announces each find; it can be turned off.
+- **Statistics**: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance, progress per boss. One click copies them as text for sharing. Play time, deaths and angler quests cover the character's whole life; the rest is counted from the moment the mod is added.
+- Window language: English (default) or Turkish.
+
+## Vanilla version
+
+1. Download `AllItemChallenge.exe` from the releases, or build it yourself (below).
+2. Start it instead of Terraria. It finds the Steam installation by itself; if it does not, put it into the folder that contains `Terraria.exe`.
+
+It starts your own Terraria with the guide added. **No game file is changed**; to play without the mod, start Terraria as usual. Progress is kept in `Documents\My Games\Terraria\AllItemChallenge`, apart from the game's saves. Language and message settings are on the Statistics page; the key can be changed in `config.json` in that folder.
+
+The program is not signed, so Windows may warn about it, and Smart App Control blocks it where that is turned on.
+
+## Building
+
+tModLoader version (builds and installs it):
+
+    powershell -ExecutionPolicy Bypass -File build.ps1
+
+Vanilla version (needs the .NET 8 SDK, result in `Vanilla\dist`):
+
+    powershell -ExecutionPolicy Bypass -File build-vanilla.ps1
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `AllItemChallenge/Stages.cs` | Boss order; stage of enemies, NPCs and conditions |
+| `AllItemChallenge/NaturalSources.cs` | Hand-maintained sources (ores, dungeon, plants...) |
+| `AllItemChallenge/CodexDatabase.cs` | Reads recipes/drops/shops from the game and computes stages |
+| `AllItemChallenge/ItemTracker.cs`, `PlayStats.cs` | Found items and statistics |
+| `AllItemChallenge/GameApi.cs` | Differences between tModLoader and plain Terraria |
+| `AllItemChallenge/UI/`, `Localization/` | The window and its texts |
+| `Vanilla/` | Launcher, saving and game hooks of the vanilla version; everything else is shared |
+| `tools/` | Downloads the wiki data and generates the data files, with the 1.4.4 / 1.4.5 differences |
+
+`Dump.cs`, `UiTest.cs` and `VanillaTest.cs` are test helpers, compiled only with `DUMP` defined.
+
+Chest, fishing, container and enemy environment data: [terraria.wiki.gg](https://terraria.wiki.gg) (CC BY-NC-SA 4.0). Not affiliated with Re-Logic.

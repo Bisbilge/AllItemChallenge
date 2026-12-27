@@ -1,0 +1,5329 @@
+[
+{
+"npcid": "448",
+"nameraw": "Gold Worm",
+"type": "gold Critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "1028",
+"nameraw": "Mc MoneyPants",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "2",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "258",
+"nameraw": "Mushi Ladybug",
+"type": "flying Enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "380",
+"nameraw": "Cultist Archer",
+"type": "enemy",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "329",
+"nameraw": "Hellhound",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "561",
+"nameraw": "Etherian Javelin Thrower",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "-43",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "190",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-38",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "191",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "178",
+"nameraw": "Steampunker",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "-39",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "562",
+"nameraw": "Etherian Javelin Thrower",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "192",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "563",
+"nameraw": "Etherian Javelin Thrower",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "-40",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "55",
+"nameraw": "Goldfish",
+"type": "critter^aquatic",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "193",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "218",
+"nameraw": "Cyan Beetle",
+"type": "enemy",
+"environment": "Ice biome",
+"hardmode": ""
+},
+{
+"npcid": "-41",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "94",
+"nameraw": "Corruptor",
+"type": "flying Enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "194",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-42",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "510",
+"nameraw": "Dune Splicer",
+"type": "enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "317",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "318",
+"nameraw": "Demon Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "471",
+"nameraw": "Goblin Warlock",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": "1"
+},
+{
+"npcid": "230",
+"nameraw": "Goldfish",
+"type": "critter",
+"environment": "Rain",
+"hardmode": ""
+},
+{
+"npcid": "7",
+"nameraw": "Devourer",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "511",
+"nameraw": "Dune Splicer",
+"type": "enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "512",
+"nameraw": "Dune Splicer",
+"type": "enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "8",
+"nameraw": "Devourer",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "9",
+"nameraw": "Devourer",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "162",
+"nameraw": "Frankenstein",
+"type": "undead Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "368",
+"nameraw": "Traveling Merchant",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "110",
+"nameraw": "Skeleton Archer",
+"type": "undead Enemy",
+"environment": "Underground/Cavern",
+"hardmode": "1"
+},
+{
+"npcid": "223",
+"nameraw": "Raincoat Zombie",
+"type": "undead Enemy",
+"environment": "Rain+Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-54",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Rain+Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "595",
+"nameraw": "Black Dragonfly",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "251",
+"nameraw": "Eyezor",
+"type": "undead Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "463",
+"nameraw": "Nailhead",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "596",
+"nameraw": "Blue Dragonfly",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "345",
+"nameraw": "Ice Queen",
+"type": "boss",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "-55",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Rain+Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "597",
+"nameraw": "Green Dragonfly",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "598",
+"nameraw": "Orange Dragonfly",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "599",
+"nameraw": "Red Dragonfly",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "600",
+"nameraw": "Yellow Dragonfly",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "45",
+"nameraw": "Tim",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "601",
+"nameraw": "Gold Dragonfly",
+"type": "gold Critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "574",
+"nameraw": "Kobold Glider",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "259",
+"nameraw": "Fungi Bulb",
+"type": "enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "575",
+"nameraw": "Kobold Glider",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "22",
+"nameraw": "Guide",
+"type": "nPC",
+"environment": "Surface/Valid house/Forest",
+"hardmode": ""
+},
+{
+"npcid": "663",
+"nameraw": "Princess",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "120",
+"nameraw": "Chaos Elemental",
+"type": "enemy",
+"environment": "Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "213",
+"nameraw": "Pirate Corsair",
+"type": "enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "138",
+"nameraw": "Illuminant Slime",
+"type": "slime",
+"environment": "Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "82",
+"nameraw": "Wraith",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": "1"
+},
+{
+"npcid": "378",
+"nameraw": "Chattering Teeth Bomb",
+"type": "enemy",
+"environment": "",
+"hardmode": "1"
+},
+{
+"npcid": "656",
+"nameraw": "Town Bunny",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "533",
+"nameraw": "Desert Spirit",
+"type": "enemy",
+"environment": "Underground Desert+Underground Corruption/Underground Desert+Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "664",
+"nameraw": "The Torch God",
+"type": "enemy",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "391",
+"nameraw": "Scutlix",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "619",
+"nameraw": "Blood Squid",
+"type": "flying Enemy",
+"environment": "Blood Moon",
+"hardmode": "1"
+},
+{
+"npcid": "485",
+"nameraw": "Grubby",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "139",
+"nameraw": "Probe",
+"type": "flying Enemy",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "175",
+"nameraw": "Angry Trapper",
+"type": "enemy",
+"environment": "Jungle/Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "441",
+"nameraw": "Tax Collector",
+"type": "nPC",
+"environment": "The Underworld/Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "390",
+"nameraw": "Scutlix Gunner",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "461",
+"nameraw": "Creature from the Deep",
+"type": "enemy^aquatic",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "-8",
+"nameraw": "Red Slime",
+"type": "slime",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "34",
+"nameraw": "Cursed Skull",
+"type": "undead Enemy^flying Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "86",
+"nameraw": "Unicorn",
+"type": "enemy",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "347",
+"nameraw": "Elf Copter",
+"type": "flying Enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "155",
+"nameraw": "Wolf",
+"type": "enemy",
+"environment": "Snow biome+Night",
+"hardmode": "1"
+},
+{
+"npcid": "464",
+"nameraw": "Vicious Bunny",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "222",
+"nameraw": "Queen Bee",
+"type": "boss",
+"environment": "Bee Hive (biome)/Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "576",
+"nameraw": "Ogre",
+"type": "boss",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "37",
+"nameraw": "Old Man",
+"type": "nPC",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "577",
+"nameraw": "Ogre",
+"type": "boss",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "72",
+"nameraw": "Blazing Wheel",
+"type": "enemy^invincible",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "133",
+"nameraw": "Wandering Eye",
+"type": "flying Enemy",
+"environment": "Surface+Night",
+"hardmode": "1"
+},
+{
+"npcid": "27",
+"nameraw": "Goblin Thief",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "407",
+"nameraw": "Flow Invader",
+"type": "flying Enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "20",
+"nameraw": "Dryad",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "467",
+"nameraw": "Deadly Sphere",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "65",
+"nameraw": "Shark",
+"type": "aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "51",
+"nameraw": "Jungle Bat",
+"type": "flying Enemy",
+"environment": "Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "620",
+"nameraw": "Hemogoblin Shark",
+"type": "aquatic",
+"environment": "Blood Moon",
+"hardmode": "1"
+},
+{
+"npcid": "657",
+"nameraw": "Queen Slime",
+"type": "boss^slime",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "140",
+"nameraw": "Possessed Armor",
+"type": "enemy",
+"environment": "Surface+Night/Underground",
+"hardmode": "1"
+},
+{
+"npcid": "376",
+"nameraw": "Sleeping Angler",
+"type": "nPC",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "369",
+"nameraw": "Angler",
+"type": "nPC",
+"environment": "Ocean/Valid house",
+"hardmode": ""
+},
+{
+"npcid": "606",
+"nameraw": "Maggot",
+"type": "critter",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "552",
+"nameraw": "Etherian Goblin",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "31",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "658",
+"nameraw": "Crystal Slime",
+"type": "slime",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "625",
+"nameraw": "Sea Turtle",
+"type": "critter^aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "-9",
+"nameraw": "Yellow Slime",
+"type": "slime",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "358",
+"nameraw": "Lightning Bug",
+"type": "critter",
+"environment": "The Hallow/Night",
+"hardmode": "1"
+},
+{
+"npcid": "553",
+"nameraw": "Etherian Goblin",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "554",
+"nameraw": "Etherian Goblin",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "-13",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "-14",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "294",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "295",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "296",
+"nameraw": "Angry Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "172",
+"nameraw": "Rune Wizard",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": "1"
+},
+{
+"npcid": "244",
+"nameraw": "Rainbow Slime",
+"type": "slime",
+"environment": "The Hallow+Rain",
+"hardmode": "1"
+},
+{
+"npcid": "111",
+"nameraw": "Goblin Archer",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "33",
+"nameraw": "Water Sphere",
+"type": "projectile NPC",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "269",
+"nameraw": "Rusty Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "662",
+"nameraw": "Pirate's Curse",
+"type": "undead Enemy^flying Enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "270",
+"nameraw": "Rusty Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "271",
+"nameraw": "Rusty Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "272",
+"nameraw": "Rusty Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "229",
+"nameraw": "Pirate",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "68",
+"nameraw": "Dungeon Guardian",
+"type": "flying Enemy^undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "382",
+"nameraw": "Ray Gunner",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "615",
+"nameraw": "Dolphin",
+"type": "critter^aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "277",
+"nameraw": "Hell Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "386",
+"nameraw": "Martian Engineer",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "16",
+"nameraw": "Mother Slime",
+"type": "slime",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "183",
+"nameraw": "Crimslime",
+"type": "slime",
+"environment": "The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "278",
+"nameraw": "Hell Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "10",
+"nameraw": "Giant Worm",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "279",
+"nameraw": "Hell Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "214",
+"nameraw": "Pirate Deadeye",
+"type": "enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "280",
+"nameraw": "Hell Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "-24",
+"nameraw": "Crimslime",
+"type": "slime",
+"environment": "The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "660",
+"nameraw": "Heavenly Slime",
+"type": "flying Enemy^slime",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "-25",
+"nameraw": "Crimslime",
+"type": "slime",
+"environment": "The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "328",
+"nameraw": "Pumpking",
+"type": "boss Part^invincible",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "11",
+"nameraw": "Giant Worm",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "12",
+"nameraw": "Giant Worm",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "220",
+"nameraw": "Sea Snail",
+"type": "aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "489",
+"nameraw": "Blood Zombie",
+"type": "undead Enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "327",
+"nameraw": "Pumpking",
+"type": "boss",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "389",
+"nameraw": "Gigazapper",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "153",
+"nameraw": "Giant Tortoise",
+"type": "enemy",
+"environment": "Jungle/Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "225",
+"nameraw": "Umbrella Slime",
+"type": "slime",
+"environment": "Rain+Day",
+"hardmode": ""
+},
+{
+"npcid": "95",
+"nameraw": "Digger",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "96",
+"nameraw": "Digger",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "97",
+"nameraw": "Digger",
+"type": "enemy",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "273",
+"nameraw": "Blue Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "417",
+"nameraw": "Sroller",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "529",
+"nameraw": "Lamia",
+"type": "enemy",
+"environment": "Underground Desert+The Corruption/Underground Desert+The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "157",
+"nameraw": "Arapaima",
+"type": "aquatic",
+"environment": "Jungle/Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "608",
+"nameraw": "Grebe",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "274",
+"nameraw": "Blue Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "609",
+"nameraw": "Grebe",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "275",
+"nameraw": "Blue Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "276",
+"nameraw": "Blue Armored Bones",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "75",
+"nameraw": "Pixie",
+"type": "flying Enemy",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "179",
+"nameraw": "Crimson Axe",
+"type": "flying Enemy",
+"environment": "Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "151",
+"nameraw": "Lava Bat",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": "1"
+},
+{
+"npcid": "137",
+"nameraw": "Illuminant Bat",
+"type": "flying Enemy",
+"environment": "Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "21",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "528",
+"nameraw": "Lamia",
+"type": "enemy",
+"environment": "Underground Desert/Underground Desert+The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "410",
+"nameraw": "Twinkle",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "87",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "409",
+"nameraw": "Twinkle Popper",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "588",
+"nameraw": "Golfer",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "449",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "488",
+"nameraw": "Target Dummy",
+"type": "furniture",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "204",
+"nameraw": "Spiked Jungle Slime",
+"type": "slime",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "88",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "-1",
+"nameraw": "Slimeling",
+"type": "slime",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "-46",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "89",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "589",
+"nameraw": "Golfer",
+"type": "nPC",
+"environment": "Underground Desert",
+"hardmode": ""
+},
+{
+"npcid": "90",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "-47",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "91",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "92",
+"nameraw": "Wyvern",
+"type": "enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "201",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "477",
+"nameraw": "Mothron",
+"type": "flying Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "450",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "-48",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "61",
+"nameraw": "Vulture",
+"type": "flying Enemy",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "-49",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "479",
+"nameraw": "Baby Mothron",
+"type": "flying Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "202",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "478",
+"nameraw": "Mothron Egg",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "451",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "254",
+"nameraw": "Spore Zombie",
+"type": "undead Enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "104",
+"nameraw": "Werewolf",
+"type": "enemy",
+"environment": "Surface+Night+Full Moon",
+"hardmode": "1"
+},
+{
+"npcid": "-50",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "-51",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "419",
+"nameraw": "Selenian",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "203",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "43",
+"nameraw": "Man Eater",
+"type": "enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "255",
+"nameraw": "Spore Zombie",
+"type": "undead Enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "452",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "236",
+"nameraw": "Jungle Creeper",
+"type": "enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "-52",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "-53",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "322",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "158",
+"nameraw": "Vampire",
+"type": "undead Enemy^flying Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "237",
+"nameraw": "Jungle Creeper",
+"type": "enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "323",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "326",
+"nameraw": "Splinterling",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "462",
+"nameraw": "Fritz",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "324",
+"nameraw": "Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "159",
+"nameraw": "Vampire",
+"type": "undead Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "287",
+"nameraw": "Bone Lee",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "13",
+"nameraw": "Eater of Worlds",
+"type": "boss Part",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "14",
+"nameraw": "Eater of Worlds",
+"type": "boss Part",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "341",
+"nameraw": "Present Mimic",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "15",
+"nameraw": "Eater of Worlds",
+"type": "boss Part",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "205",
+"nameraw": "Moth",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "578",
+"nameraw": "Etherian Lightning Bug",
+"type": "etherian Enemy^flying Enemy",
+"environment": "Old One's Army",
+"hardmode": "1"
+},
+{
+"npcid": "1029",
+"nameraw": "Mythical Wyvern Head",
+"type": "enemy",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "156",
+"nameraw": "Red Devil",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": "1"
+},
+{
+"npcid": "210",
+"nameraw": "Bee",
+"type": "flying Enemy",
+"environment": "Bee Hive (biome)/Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "211",
+"nameraw": "Bee",
+"type": "flying Enemy",
+"environment": "Bee Hive (biome)/Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "586",
+"nameraw": "Zombie Merman",
+"type": "undead Enemy^aquatic",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "93",
+"nameraw": "Giant Bat",
+"type": "flying Enemy",
+"environment": "Cavern",
+"hardmode": "1"
+},
+{
+"npcid": "639",
+"nameraw": "Amethyst Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "640",
+"nameraw": "Topaz Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "377",
+"nameraw": "Grasshopper",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "641",
+"nameraw": "Sapphire Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "642",
+"nameraw": "Emerald Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "643",
+"nameraw": "Ruby Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "644",
+"nameraw": "Diamond Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "645",
+"nameraw": "Amber Squirrel",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "372",
+"nameraw": "Sharkron",
+"type": "enemy",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "23",
+"nameraw": "Meteor Head",
+"type": "flying Enemy",
+"environment": "Meteorite (biome)",
+"hardmode": ""
+},
+{
+"npcid": "373",
+"nameraw": "Sharkron",
+"type": "enemy",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "629",
+"nameraw": "Ice Mimic",
+"type": "enemy",
+"environment": "Ice biome",
+"hardmode": "1"
+},
+{
+"npcid": "268",
+"nameraw": "Ichor Sticker",
+"type": "flying Enemy",
+"environment": "Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "44",
+"nameraw": "Undead Miner",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "283",
+"nameraw": "Necromancer",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "239",
+"nameraw": "Blood Crawler",
+"type": "enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "85",
+"nameraw": "Mimic",
+"type": "enemy",
+"environment": "Surface/Underground/Cavern/The Underworld",
+"hardmode": "1"
+},
+{
+"npcid": "468",
+"nameraw": "Dr. Man Fly",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "240",
+"nameraw": "Blood Crawler",
+"type": "enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "474",
+"nameraw": "Crimson Mimic",
+"type": "enemy",
+"environment": "Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "473",
+"nameraw": "Corrupt Mimic",
+"type": "enemy",
+"environment": "Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "224",
+"nameraw": "Flying Fish",
+"type": "flying Enemy^aquatic",
+"environment": "Rain",
+"hardmode": ""
+},
+{
+"npcid": "423",
+"nameraw": "Evolution Beast",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "475",
+"nameraw": "Hallowed Mimic",
+"type": "enemy",
+"environment": "Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "476",
+"nameraw": "Jungle Mimic",
+"type": "enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "48",
+"nameraw": "Harpy",
+"type": "flying Enemy",
+"environment": "Space",
+"hardmode": ""
+},
+{
+"npcid": "209",
+"nameraw": "Cyborg",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "460",
+"nameraw": "Butcher",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "147",
+"nameraw": "Ice Slime",
+"type": "slime",
+"environment": "Snow biome+Day",
+"hardmode": ""
+},
+{
+"npcid": "206",
+"nameraw": "Icy Merman",
+"type": "enemy",
+"environment": "Ice biome",
+"hardmode": "1"
+},
+{
+"npcid": "362",
+"nameraw": "Duck",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "363",
+"nameraw": "Duck",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "364",
+"nameraw": "Duck",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "184",
+"nameraw": "Spiked Ice Slime",
+"type": "slime",
+"environment": "Ice biome",
+"hardmode": ""
+},
+{
+"npcid": "342",
+"nameraw": "Gingerbread Man",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "365",
+"nameraw": "Duck",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "412",
+"nameraw": "Crawltipede",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "413",
+"nameraw": "Crawltipede",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "414",
+"nameraw": "Crawltipede",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "290",
+"nameraw": "Paladin",
+"type": "enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "617",
+"nameraw": "Jungle Turtle",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "638",
+"nameraw": "Town Dog",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "536",
+"nameraw": "The Bride",
+"type": "undead Enemy",
+"environment": "Blood Moon/Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "668",
+"nameraw": "Deerclops",
+"type": "boss",
+"environment": "Snow biome+Blizzard",
+"hardmode": ""
+},
+{
+"npcid": "6",
+"nameraw": "Eater of Souls",
+"type": "flying Enemy",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "109",
+"nameraw": "Clown",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": "1"
+},
+{
+"npcid": "541",
+"nameraw": "Sand Elemental",
+"type": "enemy",
+"environment": "Sandstorm",
+"hardmode": "1"
+},
+{
+"npcid": "351",
+"nameraw": "Krampus",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "-11",
+"nameraw": "Eater of Souls",
+"type": "flying Enemy",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "-12",
+"nameraw": "Eater of Souls",
+"type": "flying Enemy",
+"environment": "The Corruption",
+"hardmode": ""
+},
+{
+"npcid": "281",
+"nameraw": "Ragged Caster",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "58",
+"nameraw": "Piranha",
+"type": "aquatic",
+"environment": "Cavern/Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "399",
+"nameraw": "Martian Probe",
+"type": "flying Enemy",
+"environment": "Surface/Space",
+"hardmode": "1"
+},
+{
+"npcid": "282",
+"nameraw": "Ragged Caster",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "498",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "636",
+"nameraw": "Empress of Light",
+"type": "boss",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "549",
+"nameraw": "Mysterious Portal",
+"type": "enemy^spawner^invincible",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "499",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "122",
+"nameraw": "Gastropod",
+"type": "slime^flying Enemy",
+"environment": "The Hallow+Night",
+"hardmode": "1"
+},
+{
+"npcid": "343",
+"nameraw": "Yeti",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "257",
+"nameraw": "Anomura Fungus",
+"type": "enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "500",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "501",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "516",
+"nameraw": "Solar Flare",
+"type": "projectile NPC",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "502",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "503",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "315",
+"nameraw": "Headless Horseman",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "73",
+"nameraw": "Goblin Scout",
+"type": "goblin",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "504",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "79",
+"nameraw": "Dark Mummy",
+"type": "enemy",
+"environment": "Corrupted Desert",
+"hardmode": "1"
+},
+{
+"npcid": "505",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "525",
+"nameraw": "Vile Ghoul",
+"type": "enemy",
+"environment": "Underground Desert+Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "506",
+"nameraw": "Salamander",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "154",
+"nameraw": "Ice Tortoise",
+"type": "enemy",
+"environment": "Ice biome",
+"hardmode": "1"
+},
+{
+"npcid": "535",
+"nameraw": "Spiked Slime",
+"type": "slime",
+"environment": "Forest/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "78",
+"nameraw": "Mummy",
+"type": "enemy",
+"environment": "Desert",
+"hardmode": "1"
+},
+{
+"npcid": "524",
+"nameraw": "Ghoul",
+"type": "enemy",
+"environment": "Underground Desert",
+"hardmode": "1"
+},
+{
+"npcid": "526",
+"nameraw": "Tainted Ghoul",
+"type": "enemy",
+"environment": "Underground Desert+Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "630",
+"nameraw": "Blood Mummy",
+"type": "enemy",
+"environment": "Crimson Desert",
+"hardmode": "1"
+},
+{
+"npcid": "427",
+"nameraw": "Alien Hornet",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "56",
+"nameraw": "Snatcher",
+"type": "enemy",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "527",
+"nameraw": "Dreamer Ghoul",
+"type": "enemy",
+"environment": "Underground Desert+Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "228",
+"nameraw": "Witch Doctor",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "301",
+"nameraw": "Raven",
+"type": "flying Enemy",
+"environment": "Surface/Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "80",
+"nameraw": "Light Mummy",
+"type": "enemy",
+"environment": "Hallowed Desert",
+"hardmode": "1"
+},
+{
+"npcid": "605",
+"nameraw": "Gold Ladybug",
+"type": "gold Critter",
+"environment": "Forest+Day",
+"hardmode": ""
+},
+{
+"npcid": "163",
+"nameraw": "Black Recluse",
+"type": "enemy",
+"environment": "Spider Nest",
+"hardmode": "1"
+},
+{
+"npcid": "401",
+"nameraw": "Moon Leech Clot",
+"type": "projectile NPC",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "302",
+"nameraw": "Slime",
+"type": "slime",
+"environment": "Surface+Day+Halloween",
+"hardmode": ""
+},
+{
+"npcid": "18",
+"nameraw": "Nurse",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "238",
+"nameraw": "Black Recluse",
+"type": "enemy",
+"environment": "Spider Nest",
+"hardmode": "1"
+},
+{
+"npcid": "333",
+"nameraw": "Slime",
+"type": "slime",
+"environment": "Surface+Day+Christmas",
+"hardmode": ""
+},
+{
+"npcid": "167",
+"nameraw": "Undead Viking",
+"type": "undead Enemy",
+"environment": "Ice biome",
+"hardmode": ""
+},
+{
+"npcid": "241",
+"nameraw": "Blood Feeder",
+"type": "aquatic",
+"environment": "The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "334",
+"nameraw": "Slime",
+"type": "slime",
+"environment": "Surface+Day+Christmas",
+"hardmode": ""
+},
+{
+"npcid": "613",
+"nameraw": "Gold Water Strider",
+"type": "gold Critter^aquatic",
+"environment": "Surface+Day",
+"hardmode": ""
+},
+{
+"npcid": "335",
+"nameraw": "Slime",
+"type": "slime",
+"environment": "Surface+Day+Christmas",
+"hardmode": ""
+},
+{
+"npcid": "243",
+"nameraw": "Ice Golem",
+"type": "enemy",
+"environment": "Snow biome+Blizzard",
+"hardmode": "1"
+},
+{
+"npcid": "385",
+"nameraw": "Gray Grunt",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "336",
+"nameraw": "Slime",
+"type": "slime",
+"environment": "Surface+Day+Christmas",
+"hardmode": ""
+},
+{
+"npcid": "46",
+"nameraw": "Bunny",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "654",
+"nameraw": "Lavafly",
+"type": "critter",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "117",
+"nameraw": "Leech",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "160",
+"nameraw": "Truffle",
+"type": "nPC",
+"environment": "Glowing Mushroom biome/Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "118",
+"nameraw": "Leech",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "119",
+"nameraw": "Leech",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "487",
+"nameraw": "Buggy",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "303",
+"nameraw": "Bunny",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "337",
+"nameraw": "Bunny",
+"type": "critter",
+"environment": "Surface+Day+Christmas",
+"hardmode": ""
+},
+{
+"npcid": "540",
+"nameraw": "Bunny",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "57",
+"nameraw": "Corrupt Goldfish",
+"type": "aquatic",
+"environment": "The Corruption/Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "338",
+"nameraw": "Zombie Elf",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": ""
+},
+{
+"npcid": "447",
+"nameraw": "Gold Mouse",
+"type": "gold Critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "354",
+"nameraw": "Webbed Stylist",
+"type": "nPC",
+"environment": "Spider Nest",
+"hardmode": ""
+},
+{
+"npcid": "339",
+"nameraw": "Zombie Elf",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": ""
+},
+{
+"npcid": "340",
+"nameraw": "Zombie Elf",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": ""
+},
+{
+"npcid": "353",
+"nameraw": "Stylist",
+"type": "nPC",
+"environment": "Spider Nest/Valid house",
+"hardmode": ""
+},
+{
+"npcid": "402",
+"nameraw": "Milkyway Weaver",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": ""
+},
+{
+"npcid": "-4",
+"nameraw": "Pinky",
+"type": "slime",
+"environment": "Forest/Underground/Cavern/Jungle/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "592",
+"nameraw": "Gold Goldfish",
+"type": "gold Critter^aquatic",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "593",
+"nameraw": "Gold Goldfish",
+"type": "gold Critter^aquatic",
+"environment": "Rain",
+"hardmode": ""
+},
+{
+"npcid": "403",
+"nameraw": "Milkyway Weaver",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": ""
+},
+{
+"npcid": "227",
+"nameraw": "Painter",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "404",
+"nameraw": "Milkyway Weaver",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": ""
+},
+{
+"npcid": "293",
+"nameraw": "Skeleton Commando",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "469",
+"nameraw": "The Possessed",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "304",
+"nameraw": "Hoppin' Jack",
+"type": "enemy",
+"environment": "Forest+Night/Graveyard",
+"hardmode": "1"
+},
+{
+"npcid": "134",
+"nameraw": "The Destroyer",
+"type": "boss Part^burrowing Enemy",
+"environment": "Surface+Night/Space+Night",
+"hardmode": ""
+},
+{
+"npcid": "113",
+"nameraw": "Wall of Flesh",
+"type": "boss",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "135",
+"nameraw": "The Destroyer",
+"type": "boss Part^burrowing Enemy",
+"environment": "Surface+Night/Space+Night",
+"hardmode": ""
+},
+{
+"npcid": "136",
+"nameraw": "The Destroyer",
+"type": "boss Part^burrowing Enemy",
+"environment": "Surface+Night/Space+Night",
+"hardmode": ""
+},
+{
+"npcid": "150",
+"nameraw": "Ice Bat",
+"type": "flying Enemy",
+"environment": "Ice biome",
+"hardmode": ""
+},
+{
+"npcid": "611",
+"nameraw": "Owl",
+"type": "critter",
+"environment": "Forest+Night",
+"hardmode": ""
+},
+{
+"npcid": "361",
+"nameraw": "Frog",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "114",
+"nameraw": "Wall of Flesh",
+"type": "boss",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "406",
+"nameraw": "Mini Star Cell",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "113",
+"nameraw": "Wall of Flesh",
+"type": "boss",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "116",
+"nameraw": "The Hungry",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "689",
+"nameraw": "Owl",
+"type": "critter",
+"environment": "Forest+Night",
+"hardmode": ""
+},
+{
+"npcid": "357",
+"nameraw": "Worm",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "405",
+"nameraw": "Star Cell",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "115",
+"nameraw": "The Hungry",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "197",
+"nameraw": "Armored Viking",
+"type": "undead Enemy",
+"environment": "Ice biome",
+"hardmode": "1"
+},
+{
+"npcid": "207",
+"nameraw": "Dye Trader",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "621",
+"nameraw": "Blood Eel",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "622",
+"nameraw": "Blood Eel",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "350",
+"nameraw": "Elf Archer",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "634",
+"nameraw": "Spore Bat",
+"type": "flying Enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "623",
+"nameraw": "Blood Eel",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "555",
+"nameraw": "Etherian Goblin Bomber",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "624",
+"nameraw": "Gnome",
+"type": "enemy",
+"environment": "Living Tree",
+"hardmode": ""
+},
+{
+"npcid": "84",
+"nameraw": "Enchanted Sword",
+"type": "flying Enemy",
+"environment": "Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "556",
+"nameraw": "Etherian Goblin Bomber",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "557",
+"nameraw": "Etherian Goblin Bomber",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "628",
+"nameraw": "Angry Dandelion",
+"type": "enemy",
+"environment": "Windy Day",
+"hardmode": ""
+},
+{
+"npcid": "-5",
+"nameraw": "Baby Slime",
+"type": "slime",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "285",
+"nameraw": "Diabolist",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "546",
+"nameraw": "Angry Tumbler",
+"type": "enemy",
+"environment": "Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "633",
+"nameraw": "Zoologist",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "291",
+"nameraw": "Skeleton Sniper",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "286",
+"nameraw": "Diabolist",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "177",
+"nameraw": "Derpling",
+"type": "enemy",
+"environment": "Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "330",
+"nameraw": "Poltergeist",
+"type": "undead Enemy^flying Enemy",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "266",
+"nameraw": "Brain of Cthulhu",
+"type": "boss",
+"environment": "The Crimson/Underground Crimson",
+"hardmode": ""
+},
+{
+"npcid": "646",
+"nameraw": "Amethyst Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "647",
+"nameraw": "Topaz Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "648",
+"nameraw": "Sapphire Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "649",
+"nameraw": "Emerald Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "650",
+"nameraw": "Ruby Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "651",
+"nameraw": "Diamond Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "652",
+"nameraw": "Amber Bunny",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "520",
+"nameraw": "Martian Walker",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "152",
+"nameraw": "Giant Flying Fox",
+"type": "flying Enemy",
+"environment": "Jungle+Night",
+"hardmode": "1"
+},
+{
+"npcid": "185",
+"nameraw": "Snow Flinx",
+"type": "enemy",
+"environment": "Ice biome",
+"hardmode": ""
+},
+{
+"npcid": "355",
+"nameraw": "Firefly",
+"type": "critter",
+"environment": "Surface",
+"hardmode": ""
+},
+{
+"npcid": "267",
+"nameraw": "Creeper",
+"type": "flying Enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "659",
+"nameraw": "Bouncy Slime",
+"type": "slime",
+"environment": "The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "522",
+"nameraw": "Ancient Light",
+"type": "projectile NPC",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "216",
+"nameraw": "Pirate Captain",
+"type": "enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "375",
+"nameraw": "Truffle Worm",
+"type": "critter",
+"environment": "Glowing Mushroom biome",
+"hardmode": "1"
+},
+{
+"npcid": "374",
+"nameraw": "Truffle Worm",
+"type": "critter",
+"environment": "Glowing Mushroom biome",
+"hardmode": "1"
+},
+{
+"npcid": "344",
+"nameraw": "Everscream",
+"type": "boss",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "550",
+"nameraw": "Tavernkeep",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "579",
+"nameraw": "Unconscious Man",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "484",
+"nameraw": "Enchanted Nightcrawler",
+"type": "critter",
+"environment": "Starfall",
+"hardmode": ""
+},
+{
+"npcid": "30",
+"nameraw": "Chaos Ball",
+"type": "projectile NPC",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "665",
+"nameraw": "Chaos Ball",
+"type": "projectile NPC",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "425",
+"nameraw": "Storm Diver",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "348",
+"nameraw": "Nutcracker",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": ""
+},
+{
+"npcid": "52",
+"nameraw": "Doctor Bones",
+"type": "undead Enemy",
+"environment": "Jungle/Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "426",
+"nameraw": "Alien Queen",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "181",
+"nameraw": "Face Monster",
+"type": "enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "66",
+"nameraw": "Voodoo Demon",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "349",
+"nameraw": "Nutcracker",
+"type": "enemy",
+"environment": "Frost Moon",
+"hardmode": ""
+},
+{
+"npcid": "612",
+"nameraw": "Water Strider",
+"type": "critter^aquatic",
+"environment": "Surface+Day",
+"hardmode": ""
+},
+{
+"npcid": "221",
+"nameraw": "Squid",
+"type": "aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "444",
+"nameraw": "Gold Butterfly",
+"type": "gold Critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "580",
+"nameraw": "Antlion Charger",
+"type": "enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "508",
+"nameraw": "Giant Antlion Charger",
+"type": "enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "81",
+"nameraw": "Corrupt Slime",
+"type": "slime",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "142",
+"nameraw": "Santa Claus",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "483",
+"nameraw": "Granite Elemental",
+"type": "flying Enemy",
+"environment": "Granite Cave",
+"hardmode": ""
+},
+{
+"npcid": "415",
+"nameraw": "Drakomire",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "305",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "24",
+"nameraw": "Fire Imp",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "490",
+"nameraw": "Drippler",
+"type": "flying Enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "148",
+"nameraw": "Penguin",
+"type": "critter",
+"environment": "Snow biome",
+"hardmode": ""
+},
+{
+"npcid": "306",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "307",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "149",
+"nameraw": "Penguin",
+"type": "critter",
+"environment": "Snow biome",
+"hardmode": ""
+},
+{
+"npcid": "308",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "309",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "141",
+"nameraw": "Toxic Sludge",
+"type": "slime",
+"environment": "Underground",
+"hardmode": "1"
+},
+{
+"npcid": "310",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "311",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "587",
+"nameraw": "Wandering Eye Fish",
+"type": "flying Enemy^aquatic",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "316",
+"nameraw": "Ghost",
+"type": "undead Enemy",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "312",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "313",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "445",
+"nameraw": "Gold Frog",
+"type": "gold Critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "314",
+"nameraw": "Scarecrow",
+"type": "enemy",
+"environment": "Pumpkin Moon",
+"hardmode": ""
+},
+{
+"npcid": "28",
+"nameraw": "Goblin Warrior",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "548",
+"nameraw": "Eternia Crystal",
+"type": "background object",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "466",
+"nameraw": "Psycho",
+"type": "enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "168",
+"nameraw": "Corrupt Penguin",
+"type": "enemy",
+"environment": "Snow biome+Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "288",
+"nameraw": "Dungeon Spirit",
+"type": "flying Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "371",
+"nameraw": "Detonating Bubble",
+"type": "projectile NPC",
+"environment": "Ocean",
+"hardmode": "1"
+},
+{
+"npcid": "437",
+"nameraw": "Mysterious Tablet",
+"type": "enemy^invincible",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "42",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "667",
+"nameraw": "Golden Slime",
+"type": "slime",
+"environment": "Forest/Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "38",
+"nameraw": "Demolitionist",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "521",
+"nameraw": "Ancient Vision",
+"type": "flying Enemy",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "-16",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "519",
+"nameraw": "Solar Fragment",
+"type": "projectile NPC",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "602",
+"nameraw": "Seagull",
+"type": "critter",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "-17",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-6",
+"nameraw": "Black Slime",
+"type": "slime",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "231",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-56",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-57",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "219",
+"nameraw": "Lac Beetle",
+"type": "enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "215",
+"nameraw": "Pirate Crossbower",
+"type": "enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "232",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-58",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-59",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "481",
+"nameraw": "Hoplite",
+"type": "undead Enemy",
+"environment": "Marble Cave",
+"hardmode": ""
+},
+{
+"npcid": "603",
+"nameraw": "Seagull",
+"type": "critter",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "233",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-60",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-61",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "655",
+"nameraw": "Magma Snail",
+"type": "critter",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "234",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-62",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-63",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "235",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "443",
+"nameraw": "Gold Bunny",
+"type": "gold Critter",
+"environment": "Surface/Forest",
+"hardmode": ""
+},
+{
+"npcid": "482",
+"nameraw": "Granite Golem",
+"type": "enemy",
+"environment": "Granite Cave",
+"hardmode": ""
+},
+{
+"npcid": "-64",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "-65",
+"nameraw": "Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": ""
+},
+{
+"npcid": "77",
+"nameraw": "Armored Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "226",
+"nameraw": "Flying Snake",
+"type": "flying Enemy",
+"environment": "Jungle Temple",
+"hardmode": ""
+},
+{
+"npcid": "-15",
+"nameraw": "Armored Skeleton",
+"type": "undead Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "518",
+"nameraw": "Drakanian",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "161",
+"nameraw": "Frozen Zombie",
+"type": "undead Enemy",
+"environment": "Snow biome+Night",
+"hardmode": ""
+},
+{
+"npcid": "60",
+"nameraw": "Hellbat",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "431",
+"nameraw": "Frozen Zombie",
+"type": "undead Enemy",
+"environment": "Snow biome+Night",
+"hardmode": ""
+},
+{
+"npcid": "64",
+"nameraw": "Pink Jellyfish",
+"type": "aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "582",
+"nameraw": "Antlion Larva",
+"type": "enemy",
+"environment": "Underground Desert",
+"hardmode": ""
+},
+{
+"npcid": "63",
+"nameraw": "Blue Jellyfish",
+"type": "aquatic",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "242",
+"nameraw": "Blood Jelly",
+"type": "aquatic",
+"environment": "Underground Crimson/Ocean+The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "103",
+"nameraw": "Green Jellyfish",
+"type": "aquatic",
+"environment": "Underground/Cavern",
+"hardmode": "1"
+},
+{
+"npcid": "299",
+"nameraw": "Squirrel",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "538",
+"nameraw": "Red Squirrel",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "256",
+"nameraw": "Fungo Fish",
+"type": "aquatic",
+"environment": "Glowing Mushroom biome",
+"hardmode": "1"
+},
+{
+"npcid": "486",
+"nameraw": "Sluggy",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "661",
+"nameraw": "Prismatic Lacewing",
+"type": "critter",
+"environment": "The Hallow+Surface+Night",
+"hardmode": "1"
+},
+{
+"npcid": "568",
+"nameraw": "Wither Beast",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "607",
+"nameraw": "Pupfish",
+"type": "critter^aquatic",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "182",
+"nameraw": "Floaty Gross",
+"type": "flying Enemy^undead Enemy",
+"environment": "Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "49",
+"nameraw": "Cave Bat",
+"type": "flying Enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "583",
+"nameraw": "Pink Fairy",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "569",
+"nameraw": "Wither Beast",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "537",
+"nameraw": "Sand Slime",
+"type": "slime",
+"environment": "Underground Desert",
+"hardmode": ""
+},
+{
+"npcid": "584",
+"nameraw": "Green Fairy",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "585",
+"nameraw": "Blue Fairy",
+"type": "critter",
+"environment": "Underground",
+"hardmode": ""
+},
+{
+"npcid": "25",
+"nameraw": "Burning Sphere",
+"type": "projectile NPC",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "123",
+"nameraw": "Bound Mechanic",
+"type": "nPC",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "614",
+"nameraw": "Explosive Bunny",
+"type": "critter",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "54",
+"nameraw": "Clothier",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "124",
+"nameraw": "Mechanic",
+"type": "nPC",
+"environment": "Dungeon/Valid house",
+"hardmode": ""
+},
+{
+"npcid": "379",
+"nameraw": "Cultist Archer",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "53",
+"nameraw": "The Groom",
+"type": "undead Enemy",
+"environment": "Blood Moon/Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "424",
+"nameraw": "Predictor",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "632",
+"nameraw": "Maggot Zombie",
+"type": "undead Enemy",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "626",
+"nameraw": "Seahorse",
+"type": "critter^aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "438",
+"nameraw": "Lunatic Devotee",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "50",
+"nameraw": "King Slime",
+"type": "boss^slime",
+"environment": "Forest/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "101",
+"nameraw": "Clinger",
+"type": "enemy",
+"environment": "Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "173",
+"nameraw": "Crimera",
+"type": "flying Enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "19",
+"nameraw": "Arms Dealer",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "102",
+"nameraw": "Angler Fish",
+"type": "aquatic",
+"environment": "Cavern/Jungle/Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "551",
+"nameraw": "Betsy",
+"type": "boss",
+"environment": "Old One's Army",
+"hardmode": "1"
+},
+{
+"npcid": "-22",
+"nameraw": "Crimera",
+"type": "flying Enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "-23",
+"nameraw": "Crimera",
+"type": "flying Enemy",
+"environment": "The Crimson",
+"hardmode": ""
+},
+{
+"npcid": "360",
+"nameraw": "Glowing Snail",
+"type": "critter",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "534",
+"nameraw": "Tortured Soul",
+"type": "undead Enemy",
+"environment": "The Underworld",
+"hardmode": "1"
+},
+{
+"npcid": "446",
+"nameraw": "Gold Grasshopper",
+"type": "gold Critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "421",
+"nameraw": "Brain Suckler",
+"type": "flying Enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "212",
+"nameraw": "Pirate Deckhand",
+"type": "enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "169",
+"nameraw": "Ice Elemental",
+"type": "flying Enemy",
+"environment": "Snow biome+Night/Ice biome",
+"hardmode": "1"
+},
+{
+"npcid": "352",
+"nameraw": "Flocko",
+"type": "flying Enemy",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "4",
+"nameraw": "Eye of Cthulhu",
+"type": "boss",
+"environment": "Surface+Night/Space+Night",
+"hardmode": ""
+},
+{
+"npcid": "370",
+"nameraw": "Duke Fishron",
+"type": "boss^aquatic",
+"environment": "Ocean",
+"hardmode": "1"
+},
+{
+"npcid": "418",
+"nameraw": "Corite",
+"type": "flying Enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "359",
+"nameraw": "Snail",
+"type": "critter",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "566",
+"nameraw": "Old One's Skeleton",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "635",
+"nameraw": "Spore Skeleton",
+"type": "undead Enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "47",
+"nameraw": "Corrupt Bunny",
+"type": "enemy",
+"environment": "Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "567",
+"nameraw": "Old One's Skeleton",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "543",
+"nameraw": "Bone Biter",
+"type": "enemy",
+"environment": "Sandstorm+The Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "542",
+"nameraw": "Sand Shark",
+"type": "enemy",
+"environment": "Sandstorm",
+"hardmode": "1"
+},
+{
+"npcid": "539",
+"nameraw": "Gold Squirrel",
+"type": "gold Critter",
+"environment": "Surface/Forest",
+"hardmode": ""
+},
+{
+"npcid": "544",
+"nameraw": "Flesh Reaver",
+"type": "enemy",
+"environment": "Sandstorm+The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "604",
+"nameraw": "Ladybug",
+"type": "critter",
+"environment": "Forest+Day",
+"hardmode": ""
+},
+{
+"npcid": "545",
+"nameraw": "Crystal Thresher",
+"type": "enemy",
+"environment": "Sandstorm+The Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "145",
+"nameraw": "Snow Balla",
+"type": "enemy",
+"environment": "Frost Legion",
+"hardmode": "1"
+},
+{
+"npcid": "164",
+"nameraw": "Wall Creeper",
+"type": "enemy",
+"environment": "Spider Nest",
+"hardmode": ""
+},
+{
+"npcid": "98",
+"nameraw": "World Feeder",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "165",
+"nameraw": "Wall Creeper",
+"type": "enemy",
+"environment": "Spider Nest",
+"hardmode": ""
+},
+{
+"npcid": "166",
+"nameraw": "Swamp Thing",
+"type": "undead Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "99",
+"nameraw": "World Feeder",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "1",
+"nameraw": "Blue Slime",
+"type": "slime",
+"environment": "Forest+Day/Underground/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "100",
+"nameraw": "World Feeder",
+"type": "enemy",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "480",
+"nameraw": "Medusa",
+"type": "enemy",
+"environment": "Marble Cave",
+"hardmode": "1"
+},
+{
+"npcid": "83",
+"nameraw": "Cursed Hammer",
+"type": "flying Enemy",
+"environment": "Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "558",
+"nameraw": "Etherian Wyvern",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "400",
+"nameraw": "True Eye of Cthulhu",
+"type": "enemy^invincible",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "105",
+"nameraw": "Bound Goblin",
+"type": "nPC^goblin",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "610",
+"nameraw": "Rat",
+"type": "critter",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "594",
+"nameraw": "Windy Balloon",
+"type": "enemy",
+"environment": "Windy Day",
+"hardmode": ""
+},
+{
+"npcid": "107",
+"nameraw": "Goblin Tinkerer",
+"type": "nPC^goblin",
+"environment": "Cavern/Valid house",
+"hardmode": ""
+},
+{
+"npcid": "440",
+"nameraw": "Lunatic Cultist",
+"type": "enemy^invincible",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "559",
+"nameraw": "Etherian Wyvern",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "560",
+"nameraw": "Etherian Wyvern",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "453",
+"nameraw": "Skeleton Merchant",
+"type": "nPC",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "439",
+"nameraw": "Lunatic Cultist",
+"type": "boss",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "261",
+"nameraw": "Fungi Spore",
+"type": "projectile NPC",
+"environment": "Glowing Mushroom biome",
+"hardmode": ""
+},
+{
+"npcid": "260",
+"nameraw": "Giant Fungi Bulb",
+"type": "enemy",
+"environment": "Glowing Mushroom biome",
+"hardmode": "1"
+},
+{
+"npcid": "381",
+"nameraw": "Brain Scrambler",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "-3",
+"nameraw": "Green Slime",
+"type": "slime",
+"environment": "Forest+Day/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "292",
+"nameraw": "Tactical Skeleton",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "112",
+"nameraw": "Vile Spit",
+"type": "projectile NPC",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "666",
+"nameraw": "Vile Spit",
+"type": "projectile NPC",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": ""
+},
+{
+"npcid": "253",
+"nameraw": "Reaper",
+"type": "undead Enemy",
+"environment": "Solar Eclipse",
+"hardmode": "1"
+},
+{
+"npcid": "70",
+"nameraw": "Spike Ball",
+"type": "enemy^invincible",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "217",
+"nameraw": "Cochineal Beetle",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "387",
+"nameraw": "Tesla Turret",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "616",
+"nameraw": "Turtle",
+"type": "critter",
+"environment": "Forest+Day",
+"hardmode": ""
+},
+{
+"npcid": "252",
+"nameraw": "Parrot",
+"type": "flying Enemy",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "420",
+"nameraw": "Nebula Floater",
+"type": "flying Enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "523",
+"nameraw": "Ancient Doom",
+"type": "projectile NPC",
+"environment": "Dungeon entrance",
+"hardmode": "1"
+},
+{
+"npcid": "618",
+"nameraw": "Dreadnautilus",
+"type": "aquatic",
+"environment": "Blood Moon",
+"hardmode": "1"
+},
+{
+"npcid": "35",
+"nameraw": "Skeletron",
+"type": "boss",
+"environment": "Dungeon entrance+Night",
+"hardmode": ""
+},
+{
+"npcid": "300",
+"nameraw": "Mouse",
+"type": "critter",
+"environment": "Underground/Cavern",
+"hardmode": ""
+},
+{
+"npcid": "570",
+"nameraw": "Drakin",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "517",
+"nameraw": "Solar Pillar",
+"type": "boss",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "36",
+"nameraw": "Skeletron",
+"type": "boss Part",
+"environment": "Dungeon entrance+Night",
+"hardmode": ""
+},
+{
+"npcid": "422",
+"nameraw": "Vortex Pillar",
+"type": "boss",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "571",
+"nameraw": "Drakin",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "507",
+"nameraw": "Nebula Pillar",
+"type": "boss",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "493",
+"nameraw": "Stardust Pillar",
+"type": "boss",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "637",
+"nameraw": "Town Cat",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "-18",
+"nameraw": "Moss Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "170",
+"nameraw": "Pigron",
+"type": "flying Enemy",
+"environment": "Ice biome+Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "-19",
+"nameraw": "Moss Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "171",
+"nameraw": "Pigron",
+"type": "flying Enemy",
+"environment": "Ice biome+Underground Hallow",
+"hardmode": "1"
+},
+{
+"npcid": "176",
+"nameraw": "Moss Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "180",
+"nameraw": "Pigron",
+"type": "flying Enemy",
+"environment": "Ice biome+Underground Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "32",
+"nameraw": "Dark Caster",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "-20",
+"nameraw": "Moss Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "-21",
+"nameraw": "Moss Hornet",
+"type": "flying Enemy",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "470",
+"nameraw": "Vicious Penguin",
+"type": "enemy",
+"environment": "Snow biome+Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "494",
+"nameraw": "Crawdad",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "411",
+"nameraw": "Stargazer",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "429",
+"nameraw": "Vortexian",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "495",
+"nameraw": "Crawdad",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "143",
+"nameraw": "Snowman Gangsta",
+"type": "enemy",
+"environment": "Frost Legion",
+"hardmode": "1"
+},
+{
+"npcid": "472",
+"nameraw": "Shadowflame Apparition",
+"type": "flying Enemy^undead Enemy",
+"environment": "Goblin Army",
+"hardmode": "1"
+},
+{
+"npcid": "454",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "325",
+"nameraw": "Mourning Wood",
+"type": "boss",
+"environment": "Pumpkin Moon",
+"hardmode": "1"
+},
+{
+"npcid": "455",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "456",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "457",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "465",
+"nameraw": "Vicious Goldfish",
+"type": "aquatic",
+"environment": "The Crimson/Blood Moon",
+"hardmode": ""
+},
+{
+"npcid": "458",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "459",
+"nameraw": "Phantasm Dragon",
+"type": "enemy",
+"environment": "Dungeon entrance",
+"hardmode": ""
+},
+{
+"npcid": "29",
+"nameraw": "Goblin Sorcerer",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "346",
+"nameraw": "Santa-NK1",
+"type": "boss",
+"environment": "Frost Moon",
+"hardmode": "1"
+},
+{
+"npcid": "17",
+"nameraw": "Merchant",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "442",
+"nameraw": "Gold Bird",
+"type": "gold Critter",
+"environment": "Forest/Snow biome/The Hallow",
+"hardmode": ""
+},
+{
+"npcid": "106",
+"nameraw": "Bound Wizard",
+"type": "nPC",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "108",
+"nameraw": "Wizard",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": "1"
+},
+{
+"npcid": "196",
+"nameraw": "Nymph",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "428",
+"nameraw": "Alien Larva",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "195",
+"nameraw": "Lost Girl",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "71",
+"nameraw": "Dungeon Slime",
+"type": "slime",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "69",
+"nameraw": "Antlion",
+"type": "enemy",
+"environment": "Desert/Underground Desert",
+"hardmode": ""
+},
+{
+"npcid": "67",
+"nameraw": "Crab",
+"type": "enemy",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "289",
+"nameraw": "Giant Cursed Skull",
+"type": "undead Enemy^flying Enemy",
+"environment": "Dungeon",
+"hardmode": "1"
+},
+{
+"npcid": "174",
+"nameraw": "Herpling",
+"type": "enemy",
+"environment": "The Crimson",
+"hardmode": "1"
+},
+{
+"npcid": "-2",
+"nameraw": "Slimer",
+"type": "slime",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "581",
+"nameraw": "Antlion Swarmer",
+"type": "flying Enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "121",
+"nameraw": "Slimer",
+"type": "flying Enemy^slime",
+"environment": "The Corruption/Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "509",
+"nameraw": "Giant Antlion Swarmer",
+"type": "flying Enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "144",
+"nameraw": "Mister Stabby",
+"type": "enemy",
+"environment": "Frost Legion",
+"hardmode": "1"
+},
+{
+"npcid": "26",
+"nameraw": "Goblin Peon",
+"type": "goblin",
+"environment": "Goblin Army",
+"hardmode": ""
+},
+{
+"npcid": "1005",
+"nameraw": "Shadow Hammer",
+"type": "flying Enemy",
+"environment": "Underground Corruption",
+"hardmode": "1"
+},
+{
+"npcid": "388",
+"nameraw": "Martian Drone",
+"type": "flying Enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "627",
+"nameraw": "Gold Seahorse",
+"type": "gold Critter^aquatic",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "572",
+"nameraw": "Kobold",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "39",
+"nameraw": "Bone Serpent",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "573",
+"nameraw": "Kobold",
+"type": "enemy",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "40",
+"nameraw": "Bone Serpent",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "631",
+"nameraw": "Rock Golem",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": "1"
+},
+{
+"npcid": "41",
+"nameraw": "Bone Serpent",
+"type": "enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "496",
+"nameraw": "Giant Shelly",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "416",
+"nameraw": "Drakomire Rider",
+"type": "enemy",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "62",
+"nameraw": "Demon",
+"type": "flying Enemy",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "250",
+"nameraw": "Angry Nimbus",
+"type": "flying Enemy",
+"environment": "Rain",
+"hardmode": "1"
+},
+{
+"npcid": "497",
+"nameraw": "Giant Shelly",
+"type": "enemy",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "-7",
+"nameraw": "Purple Slime",
+"type": "slime",
+"environment": "Forest+Day/Slime Rain",
+"hardmode": ""
+},
+{
+"npcid": "530",
+"nameraw": "Sand Poacher",
+"type": "enemy",
+"environment": "Underground Desert",
+"hardmode": "1"
+},
+{
+"npcid": "74",
+"nameraw": "Bird",
+"type": "critter",
+"environment": "Forest/Snow biome/The Hallow",
+"hardmode": ""
+},
+{
+"npcid": "297",
+"nameraw": "Blue Jay",
+"type": "critter",
+"environment": "Forest/Snow biome/The Hallow",
+"hardmode": ""
+},
+{
+"npcid": "298",
+"nameraw": "Cardinal",
+"type": "critter",
+"environment": "Forest/Snow biome/The Hallow",
+"hardmode": ""
+},
+{
+"npcid": "531",
+"nameraw": "Sand Poacher",
+"type": "enemy",
+"environment": "Underground Desert",
+"hardmode": "1"
+},
+{
+"npcid": "685",
+"nameraw": "Old Shaking Chest",
+"type": "nPC",
+"environment": "Cavern",
+"hardmode": ""
+},
+{
+"npcid": "677",
+"nameraw": "Faeling",
+"type": "critter",
+"environment": "Aether",
+"hardmode": ""
+},
+{
+"npcid": "669",
+"nameraw": "Stinkbug",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "676",
+"nameraw": "Shimmer Slime",
+"type": "slime",
+"environment": "Aether",
+"hardmode": ""
+},
+{
+"npcid": "366",
+"nameraw": "Scorpion",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "367",
+"nameraw": "Scorpion",
+"type": "critter",
+"environment": "Desert",
+"hardmode": ""
+},
+{
+"npcid": "673",
+"nameraw": "Toucan",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "686",
+"nameraw": "Clumsy Balloon Slime",
+"type": "nPC^slime",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "687",
+"nameraw": "Mystic Frog",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "675",
+"nameraw": "Gray Cockatiel",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "674",
+"nameraw": "Yellow Cockatiel",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "671",
+"nameraw": "Scarlet Macaw",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "672",
+"nameraw": "Blue Macaw",
+"type": "critter",
+"environment": "Jungle",
+"hardmode": ""
+},
+{
+"npcid": "688",
+"nameraw": "Pufferfish",
+"type": "critter",
+"environment": "Ocean",
+"hardmode": ""
+},
+{
+"npcid": "694",
+"nameraw": "Water Bolt Mimic",
+"type": "enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "691",
+"nameraw": "Moss Zombie",
+"type": "undead Enemy",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "690",
+"nameraw": "Statue",
+"type": "enemy",
+"environment": "Graveyard",
+"hardmode": ""
+},
+{
+"npcid": "693",
+"nameraw": "Librarian Skeleton",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "696",
+"nameraw": "Foxparks",
+"type": "",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "695",
+"nameraw": "Cattiva",
+"type": "",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "5",
+"nameraw": "Servant of Cthulhu",
+"type": "flying Enemy",
+"environment": "Surface+Night/Space+Night",
+"hardmode": ""
+},
+{
+"npcid": "284",
+"nameraw": "Necromancer",
+"type": "undead Enemy",
+"environment": "Dungeon",
+"hardmode": ""
+},
+{
+"npcid": "692",
+"nameraw": "Orca",
+"type": "enemy",
+"environment": "Ocean",
+"hardmode": "1"
+},
+{
+"npcid": "-10",
+"nameraw": "Jungle Slime",
+"type": "slime",
+"environment": "Jungle+Day",
+"hardmode": ""
+},
+{
+"npcid": "513",
+"nameraw": "Tomb Crawler",
+"type": "burrowing Enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "514",
+"nameraw": "Tomb Crawler",
+"type": "burrowing Enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "515",
+"nameraw": "Tomb Crawler",
+"type": "burrowing Enemy",
+"environment": "Underground Desert/Sandstorm",
+"hardmode": ""
+},
+{
+"npcid": "564",
+"nameraw": "Dark Mage",
+"type": "boss",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "565",
+"nameraw": "Dark Mage",
+"type": "boss",
+"environment": "Old One's Army",
+"hardmode": ""
+},
+{
+"npcid": "59",
+"nameraw": "Lava Slime",
+"type": "slime",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "356",
+"nameraw": "Butterfly",
+"type": "critter",
+"environment": "Forest",
+"hardmode": ""
+},
+{
+"npcid": "653",
+"nameraw": "Hell Butterfly",
+"type": "critter",
+"environment": "The Underworld",
+"hardmode": ""
+},
+{
+"npcid": "532",
+"nameraw": "Basilisk",
+"type": "enemy",
+"environment": "Underground Desert",
+"hardmode": "1"
+},
+{
+"npcid": "208",
+"nameraw": "Party Girl",
+"type": "nPC",
+"environment": "Valid house",
+"hardmode": ""
+},
+{
+"npcid": "3",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-26",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-27",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "430",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "132",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-28",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-29",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "186",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-30",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-31",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "432",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "187",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-32",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-33",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "433",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "188",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-34",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-35",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "434",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "189",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-36",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-37",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "435",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "200",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-44",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "-45",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "436",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "590",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "591",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "319",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "320",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "321",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "331",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "332",
+"nameraw": "Zombie",
+"type": "undead Enemy",
+"environment": "Surface+Night",
+"hardmode": ""
+},
+{
+"npcid": "684",
+"nameraw": "Squire Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "680",
+"nameraw": "Clumsy Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "670",
+"nameraw": "Nerdy Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "682",
+"nameraw": "Surly Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "683",
+"nameraw": "Mystic Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "679",
+"nameraw": "Elder Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "678",
+"nameraw": "Cool Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": ""
+},
+{
+"npcid": "681",
+"nameraw": "Diva Slime",
+"type": "nPC",
+"environment": "",
+"hardmode": "1"
+},
+{
+"npcid": "491",
+"nameraw": "Flying Dutchman",
+"type": "boss",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "492",
+"nameraw": "Dutchman Cannon",
+"type": "boss Part",
+"environment": "Pirate Invasion",
+"hardmode": "1"
+},
+{
+"npcid": "246",
+"nameraw": "Golem Head",
+"type": "boss Part",
+"environment": "Jungle Temple",
+"hardmode": "1"
+},
+{
+"npcid": "247",
+"nameraw": "Golem Fist",
+"type": "boss Part",
+"environment": "Jungle Temple",
+"hardmode": "1"
+},
+{
+"npcid": "248",
+"nameraw": "Golem Fist",
+"type": "boss Part",
+"environment": "Jungle Temple",
+"hardmode": "1"
+},
+{
+"npcid": "249",
+"nameraw": "Golem Head",
+"type": "boss Part^invincible",
+"environment": "Jungle Temple",
+"hardmode": "1"
+},
+{
+"npcid": "245",
+"nameraw": "Golem",
+"type": "boss Part",
+"environment": "Jungle Temple",
+"hardmode": "1"
+},
+{
+"npcid": "383",
+"nameraw": "Martian Officer",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "384",
+"nameraw": "Bubble Shield",
+"type": "enemy",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "392",
+"nameraw": "Martian Saucer",
+"type": "boss",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "394",
+"nameraw": "Martian Saucer Cannon",
+"type": "boss Part",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "393",
+"nameraw": "Martian Saucer Turret",
+"type": "boss Part",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "395",
+"nameraw": "Martian Saucer",
+"type": "flying Enemy^boss Part",
+"environment": "Martian Madness",
+"hardmode": "1"
+},
+{
+"npcid": "397",
+"nameraw": "Moon Lord's Hand",
+"type": "boss Part",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "396",
+"nameraw": "Moon Lord",
+"type": "boss Part",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "398",
+"nameraw": "Moon Lord's Core",
+"type": "boss Part",
+"environment": "Lunar Events",
+"hardmode": "1"
+},
+{
+"npcid": "262",
+"nameraw": "Plantera",
+"type": "boss",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "263",
+"nameraw": "Plantera's Hook",
+"type": "boss Part^invincible",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "264",
+"nameraw": "Plantera's Tentacle",
+"type": "boss Part",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "265",
+"nameraw": "Spore",
+"type": "projectile NPC",
+"environment": "Underground Jungle",
+"hardmode": "1"
+},
+{
+"npcid": "127",
+"nameraw": "Skeletron Prime",
+"type": "boss",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "129",
+"nameraw": "Prime Saw",
+"type": "boss Part",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "128",
+"nameraw": "Prime Cannon",
+"type": "boss Part",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "131",
+"nameraw": "Prime Laser",
+"type": "boss Part",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "130",
+"nameraw": "Prime Vice",
+"type": "boss Part",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "126",
+"nameraw": "Spazmatism",
+"type": "boss",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "125",
+"nameraw": "Retinazer",
+"type": "boss",
+"environment": "Surface+Night/Space+Night",
+"hardmode": "1"
+},
+{
+"npcid": "198",
+"nameraw": "Lihzahrd",
+"type": "enemy",
+"environment": "Jungle Temple",
+"hardmode": ""
+},
+{
+"npcid": "199",
+"nameraw": "Lihzahrd",
+"type": "enemy",
+"environment": "Jungle Temple",
+"hardmode": ""
+}
+]
