@@ -58,4 +58,10 @@ Vanilla version (needs the .NET 8 SDK, result in `Vanilla\dist`):
 
 `Dump.cs`, `UiTest.cs` and `VanillaTest.cs` are test helpers, compiled only with `DUMP` defined.
 
-Chest, fishing, container and enemy environment data: [terraria.wiki.gg](https://terraria.wiki.gg) (CC BY-NC-SA 4.0). Not affiliated with Re-Logic.
+## License
+
+The code is under the [MIT License](LICENSE).
+
+The data taken from [terraria.wiki.gg](https://terraria.wiki.gg) (chest, fishing, container and enemy environment data) is **not**: it stays under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). That covers `AllItemChallenge/Data/`, `Vanilla/Data/` and `tools/wiki-cache/`, and the copies of that data inside the downloads. It was shortened and rearranged for the mod.
+
+Terraria belongs to Re-Logic. This project is not affiliated with Re-Logic and contains none of the game's files.
