@@ -36,6 +36,11 @@ EN: {
 		Title: Statistics
 		Copy: Copy as text (to share)
 		Copied: Copied! Paste it anywhere with Ctrl+V.
+		Image: Share as a picture
+		ImageCopied: "Copied! Paste it with Ctrl+V. Also saved in Pictures\\All Item Challenge."
+		ImageSaved: "Saved in Pictures\\All Item Challenge."
+		ImageFailed: "The picture could not be made: {0}"
+		ImageNote: "* counted since the mod was added"
 		Percent: "{0}%"
 		Duration: "{0} h {1} min"
 		DistanceValue: "{0} blocks ({1} km)"
@@ -159,6 +164,11 @@ TR: {
 		Title: İstatistikler
 		Copy: Metin olarak kopyala (paylaşmak için)
 		Copied: Kopyalandı! Ctrl+V ile istediğin yere yapıştır.
+		Image: Görsel olarak paylaş
+		ImageCopied: "Kopyalandı! Ctrl+V ile yapıştır. Resimler\\All Item Challenge klasörüne de kaydedildi."
+		ImageSaved: "Resimler\\All Item Challenge klasörüne kaydedildi."
+		ImageFailed: "Görsel hazırlanamadı: {0}"
+		ImageNote: "* mod eklendiğinden beri sayılan"
 		Percent: %{0}
 		Duration: "{0} sa {1} dk"
 		DistanceValue: "{0} blok ({1} km)"

@@ -7,6 +7,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.ID;
 using Terraria.IO;
+using AllItemChallenge.UI;
 
 namespace AllItemChallenge;
 
@@ -144,7 +145,10 @@ static class VanillaTest
 			if (index >= targets.Count) {
 				_mouse = null;
 				Capture("clicks");
-				File.WriteAllText(Folder + "/done.txt", "ok");
+				ShareCard.Request(result => {
+					Log($"card: {result}");
+					File.WriteAllText(Folder + "/done.txt", "ok");
+				});
 				_clickStep = -1;
 				return;
 			}

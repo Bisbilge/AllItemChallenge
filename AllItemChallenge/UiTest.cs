@@ -103,6 +103,7 @@ public class UiTest : ModSystem
 				}
 				if (shot == Items.Length + 1) {
 					Capture(folder + "/stats.png");
+					UI.ShareCard.Request(result => File.AppendAllText(folder + "/checks.txt", $"card: {result}\n"));
 					Item stack = Main.LocalPlayer.inventory.FirstOrDefault(i => i.type == ItemID.StoneBlock);
 					File.AppendAllText(folder + "/checks.txt", $"stone in inventory={stack?.stack} all stacks={Main.LocalPlayer.inventory.Sum(i => i.stack)}\n");
 					File.AppendAllText(folder + "/checks.txt", $"picked up={ItemTracker.Current.Stats["sum/picked"]} (25 expected)\n");

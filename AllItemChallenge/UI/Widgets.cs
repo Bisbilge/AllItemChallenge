@@ -46,6 +46,17 @@ public static class Render
 		sb.Draw(texture, center, frame, color, 0f, frame.Size() / 2f, scale, SpriteEffects.None, 0f);
 	}
 
+	/// <summary>The map head of the stage's boss, if it has one.</summary>
+	public static void StageIcon(SpriteBatch sb, Stage stage, Vector2 center, float size)
+	{
+		int npc = Stages.IconNpc[(int)stage], head = npc > 0 ? NPCID.Sets.BossHeadTextures[npc] : -1;
+		if (head < 0)
+			return;
+		Texture2D texture = TextureAssets.NpcHeadBoss[head].Value;
+		float scale = Math.Min(1f, size / Math.Max(texture.Width, texture.Height));
+		sb.Draw(texture, center, null, Color.White, 0f, texture.Size() / 2f, scale, SpriteEffects.None, 0f);
+	}
+
 	public static void ShowItemTooltip(int type)
 	{
 		Item item = ContentSamples.ItemsByType[type];

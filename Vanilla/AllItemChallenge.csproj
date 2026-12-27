@@ -7,7 +7,7 @@
     <LangVersion>12</LangVersion>
     <AssemblyName>AllItemChallenge</AssemblyName>
     <RootNamespace>AllItemChallenge</RootNamespace>
-    <Version>0.2.0</Version>
+    <Version>0.3.0</Version>
     <Authors>bisbilge</Authors>
     <Product>All Item Challenge</Product>
     <DefineConstants>$(DefineConstants);VANILLA</DefineConstants>

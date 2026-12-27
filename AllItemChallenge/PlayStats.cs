@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Text;
+using AllItemChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameContent.Achievements;
@@ -17,6 +18,8 @@ public class PlayStats
 	const string Time = "sum/time", Distance = "sum/distance", Plants = "sum/plants", Picked = "sum/picked", Crafted = "sum/crafted",
 		Critters = "sum/critters", Blocks = "block/", Enemies = "enemy/", Bosses = "boss/";
 	const int Top = 5;
+	/// <summary>One block is two feet.</summary>
+	const double KilometresPerBlock = 0.0006096;
 
 	/// <summary>Keyed by names rather than ids, which can change when mods do.</summary>
 	readonly Dictionary<string, long> _counts = new();
@@ -69,7 +72,12 @@ public class PlayStats
 		_current = null;
 	}
 
-	static void DrawStarts(GameTime time) => _drawing = true;
+	static void DrawStarts(GameTime time)
+	{
+		ShareCard.MakeRequested();
+		_drawing = true;
+	}
+
 	static void DrawEnds(GameTime time) => _drawing = false;
 
 	static PlayStats Of(Player player) => player.whoAmI == Main.myPlayer && !Main.gameMenu ? _current?.Invoke() : null;
@@ -126,6 +134,22 @@ public class PlayStats
 
 	static string Duration(TimeSpan time) => Loc.T("Stats.Duration", Number((long)time.TotalHours), time.Minutes);
 
+	/// <summary>"12 / 340 (3.5%)"</summary>
+	public static string Share(int part, int whole) => $"{Number(part)} / {Number(whole)} ({Percent(part, whole)})";
+
+	/// <summary>The few numbers that go on the picture for sharing.</summary>
+	public IEnumerable<(string Label, string Value)> Highlights(Player player)
+	{
+		yield return (Loc.T("Stats.PlayTime"), Duration(Main.ActivePlayerFileData.GetPlayTime()));
+		yield return (Loc.T("Stats.Deaths"), Number(player.numberOfDeathsPVE + player.numberOfDeathsPVP));
+		yield return (Loc.T("Stats.Blocks") + " *", Number(Sum(Blocks)));
+		yield return (Loc.T("Stats.Enemies") + " *", Number(Sum(Enemies)));
+		yield return (Loc.T("Stats.Bosses") + " *", Number(Sum(Bosses)));
+		yield return (Loc.T("Stats.Picked") + " *", Number(this[Picked]));
+		yield return (Loc.T("Stats.Crafted") + " *", Number(this[Crafted]));
+		yield return (Loc.T("Stats.Distance") + " *", (this[Distance] * KilometresPerBlock).ToString("0.0", Culture) + " km");
+	}
+
 	public List<Line> Describe(Player player, ISet<int> found)
 	{
 		var lines = new List<Line>();
@@ -134,7 +158,7 @@ public class PlayStats
 
 		var tracked = CodexDatabase.Tracked;
 		int owned = tracked.Count(e => found.Contains(e.Type));
-		Row("Items", $"{Number(owned)} / {Number(tracked.Count)} ({Percent(owned, tracked.Count)})");
+		Row("Items", Share(owned, tracked.Count));
 		Row("PlayTime", Duration(Main.ActivePlayerFileData.GetPlayTime()));
 		Row("Deaths", Number(player.numberOfDeathsPVE + player.numberOfDeathsPVP));
 		if (player.numberOfDeathsPVP > 0)
@@ -150,8 +174,7 @@ public class PlayStats
 		Row("Critters", Number(this[Critters]));
 		Row("Picked", Number(this[Picked]));
 		Row("Crafted", Number(this[Crafted]));
-		// One block is two feet.
-		Row("Distance", Loc.T("Stats.DistanceValue", Number(this[Distance]), (this[Distance] * 0.0006096).ToString("0.0", Culture)));
+		Row("Distance", Loc.T("Stats.DistanceValue", Number(this[Distance]), (this[Distance] * KilometresPerBlock).ToString("0.0", Culture)));
 
 		AddTop(lines, "TopBosses", Bosses, NpcName, int.MaxValue);
 		AddTop(lines, "TopEnemies", Enemies, NpcName, Top);

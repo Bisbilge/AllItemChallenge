@@ -4,9 +4,7 @@ using System.Linq;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
-using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
-using Terraria.ID;
 using Terraria.UI;
 
 namespace AllItemChallenge.UI;
@@ -248,12 +246,8 @@ public class StageList : UIElement
 			else if (row == hovered)
 				Render.Box(sb, box, Render.Hover);
 
-			int head = stage is Stage b && Stages.IconNpc[(int)b] > 0 ? NPCID.Sets.BossHeadTextures[Stages.IconNpc[(int)b]] : -1;
-			if (head >= 0) {
-				Texture2D texture = TextureAssets.NpcHeadBoss[head].Value;
-				float scale = Math.Min(1f, (box.Height - 2f) / Math.Max(texture.Width, texture.Height));
-				sb.Draw(texture, new Vector2(box.X + 16, box.Center.Y), null, Color.White, 0f, texture.Size() / 2f, scale, SpriteEffects.None, 0f);
-			}
+			if (stage is Stage b)
+				Render.StageIcon(sb, b, new Vector2(box.X + 16, box.Center.Y), box.Height - 2f);
 			string count = $"{found}/{total}";
 			float countWidth = Render.TextWidth(count, 0.75f);
 			string name = stage is Stage n ? Loc.StageName(n) : Loc.T("AllItems");

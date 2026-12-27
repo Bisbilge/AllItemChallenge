@@ -10,7 +10,7 @@ A collection guide for Terraria that lists every item in boss order and shows wh
 - **K**: open/close the window. Press it while hovering an item to jump to that item.
 - **Left click**: details. **Right click**: toggle the found mark by hand.
 - Items you own are marked automatically. A "New Item Found!" message with the achievement sound announces each find; it can be turned off.
-- **Statistics**: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance, progress per boss. One click copies them as text for sharing. Play time, deaths and angler quests cover the character's whole life; the rest is counted from the moment the mod is added.
+- **Statistics**: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance, progress per boss. One click copies them as text for sharing, another makes a picture of them (copied and saved in Pictures\All Item Challenge). Play time, deaths and angler quests cover the character's whole life; the rest is counted from the moment the mod is added.
 - Window language: English (default) or Turkish.
 
 ## Vanilla version

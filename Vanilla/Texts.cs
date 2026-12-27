@@ -30,7 +30,7 @@ public static class Texts
 			if (value == "{")
 				path.Push(key + ".");
 			else
-				texts[key] = value.Length > 1 && value[0] == '"' ? value.Substring(1, value.Length - 2).Replace("\\\"", "\"") : value;
+				texts[key] = value.Length > 1 && value[0] == '"' ? value.Substring(1, value.Length - 2).Replace("\\\"", "\"").Replace(@"\\", @"\") : value;
 		}
 		return texts;
 	}

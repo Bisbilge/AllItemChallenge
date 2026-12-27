@@ -38,7 +38,8 @@ public class DetailList : ScrollArea
 #if DUMP
 	public bool ShowingStats => _stats;
 #endif
-	int _statsAge, _copied;
+	int _statsAge, _copied, _imageShown;
+	string _imageResult;
 
 	public DetailList(CodexUI ui, UIScrollbar bar) : base(bar) => _ui = ui;
 
@@ -58,6 +59,8 @@ public class DetailList : ScrollArea
 	{
 		if (_copied > 0)
 			_copied--;
+		if (_imageShown > 0)
+			_imageShown--;
 		if (_stats && ++_statsAge >= 30)
 			Rebuild(false);
 	}
@@ -72,6 +75,13 @@ public class DetailList : ScrollArea
 			_copied = 180;
 			Rebuild(false);
 		} });
+		_rows.Add(new Row { Text = _imageShown > 0 ? _imageResult : Loc.T("Stats.Image"), Color = _imageShown > 0 ? Color.LightGreen : Color.SkyBlue, Click = () =>
+			ShareCard.Request(result => {
+				_imageResult = result;
+				_imageShown = 420;
+				Rebuild(false);
+			})
+		});
 #if VANILLA
 		// tModLoader has a settings screen of its own.
 		CodexConfig config = CodexConfig.Current;

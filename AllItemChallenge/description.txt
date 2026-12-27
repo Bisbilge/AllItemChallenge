@@ -1,6 +1,6 @@
 All Item Challenge tracks every item in the game: which ones you have found, where each one comes from, its full crafting tree, and the boss stage at which it becomes available.
 
-Statistics page: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance and progress per boss, with one click to copy it all as text.
+Statistics page: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance and progress per boss, with one click to copy it all as text or to share it as a picture.
 
 Default key: K (press it while hovering an item to jump straight to that item).
 
