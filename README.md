@@ -2,10 +2,16 @@
 
 A collection guide for Terraria that lists every item in boss order and shows where each one comes from and its crafting tree. By **bisbilge**.
 
-| Version | For | Items |
+## Download
+
+| Download | For | Items |
 | --- | --- | --- |
-| **tModLoader** (`AllItemChallenge/`) | tModLoader, based on Terraria 1.4.4.9 | 5389 |
-| **Vanilla** (`Vanilla/`) | plain Terraria 1.4.5 and later, Windows (built against 1.4.6.2) | 6117 |
+| **[AllItemChallenge.exe](https://github.com/Bisbilge/AllItemChallenge/releases/download/v0.2/AllItemChallenge.exe)** | plain Terraria 1.4.5 and later, Windows (built against 1.4.6.2), test release | 6117 |
+| **[AllItemChallenge.tmod](https://github.com/Bisbilge/AllItemChallenge/releases/download/v0.2/AllItemChallenge.tmod)** | tModLoader, based on Terraria 1.4.4.9 | 5389 |
+
+Both files are also on the [releases page](https://github.com/Bisbilge/AllItemChallenge/releases). The green **Code** button only gives the source code.
+
+## Features
 
 - **K**: open/close the window. Press it while hovering an item to jump to that item.
 - **Left click**: details. **Right click**: toggle the found mark by hand.
@@ -13,9 +19,14 @@ A collection guide for Terraria that lists every item in boss order and shows wh
 - **Statistics**: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance, progress per boss. One click copies them as text for sharing, another makes a picture of them (copied and saved in Pictures\All Item Challenge). Play time, deaths and angler quests cover the character's whole life; the rest is counted from the moment the mod is added.
 - Window language: English (default) or Turkish.
 
+## tModLoader version
+
+1. Download [AllItemChallenge.tmod](https://github.com/Bisbilge/AllItemChallenge/releases/download/v0.2/AllItemChallenge.tmod) and put it into `Documents\My Games\Terraria\tModLoader\Mods`.
+2. Enable it in the game under **Workshop > Manage Mods**.
+
 ## Vanilla version
 
-1. Download `AllItemChallenge.exe` from the releases, or build it yourself (below).
+1. Download [AllItemChallenge.exe](https://github.com/Bisbilge/AllItemChallenge/releases/download/v0.2/AllItemChallenge.exe), or build it yourself (below).
 2. Start it instead of Terraria. It finds the Steam installation by itself; if it does not, put it into the folder that contains `Terraria.exe`.
 
 It starts your own Terraria with the guide added. **No game file is changed**; to play without the mod, start Terraria as usual. Progress is kept in `Documents\My Games\Terraria\AllItemChallenge`, apart from the game's saves. Language and message settings are on the Statistics page; the key can be changed in `config.json` in that folder.
