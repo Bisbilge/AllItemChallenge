@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using System.IO;
+using System.Linq;
 using AllItemChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
@@ -32,6 +34,34 @@ public class CodexSystem : ModSystem
 	}
 
 	public override void Unload() => ToggleKey = null;
+
+	/// <summary>
+	/// tModLoader leaves the keys of newly added mods unbound, so the default is set here. Only once:
+	/// a small file remembers it, so a key the player removes later stays removed.
+	/// </summary>
+	internal static void AssignDefaultKey()
+	{
+		string marker = Path.Combine(Main.SavePath, "AllItemChallenge", "key-assigned.txt");
+		if (File.Exists(marker))
+			return;
+		List<string> keys = ToggleKey.GetAssignedKeys(InputMode.Keyboard);
+		if (keys.Count == 0) {
+			bool taken = PlayerInput.CurrentProfile.InputModes[InputMode.Keyboard].KeyStatus.Values.Any(used => used.Contains("K"));
+			if (taken) {
+				Main.NewText(Loc.T("Settings.KeyTaken"), Color.Gold);
+			}
+			else {
+				keys.Add("K");
+				PlayerInput.Save();
+				Main.NewText(Loc.T("Settings.KeyAssigned"), Color.Gold);
+			}
+		}
+		try {
+			Directory.CreateDirectory(Path.GetDirectoryName(marker));
+			File.WriteAllText(marker, "The default key was offered once. Change it under Settings > Controls.");
+		}
+		catch (IOException) { }
+	}
 
 #if DUMP
 	public override void PostSetupRecipes()

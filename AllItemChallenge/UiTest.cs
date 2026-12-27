@@ -49,6 +49,15 @@ public class UiTest : ModSystem
 			int shot = _frames / 40 - 2;
 			if (_frames % 40 == 0 && shot >= 0 && shot < Items.Length)
 				system.Toggle(Items[shot]);
+			if (_frames == 10) {
+				// First entry assigned K; a key removed by the player must stay removed.
+				var keys = CodexSystem.ToggleKey.GetAssignedKeys(Terraria.GameInput.InputMode.Keyboard);
+				string first = string.Join(",", keys);
+				keys.Clear();
+				CodexSystem.AssignDefaultKey();
+				File.WriteAllText(folder + "/key.txt", $"first=[{first}] after removing=[{string.Join(",", keys)}]\n");
+				keys.Add("K");
+			}
 			if (_frames == 20)
 				Main.LocalPlayer.inventory[0].SetDefaults(ItemID.Shellphone);
 			if (_frames == 45) {

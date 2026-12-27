@@ -16,7 +16,11 @@ public class CodexPlayer : ModPlayer
 			CodexSystem.Instance.Toggle(Main.HoverItem?.type ?? 0);
 	}
 
-	public override void OnEnterWorld() => Tracker.EnterWorld();
+	public override void OnEnterWorld()
+	{
+		CodexSystem.AssignDefaultKey();
+		Tracker.EnterWorld();
+	}
 
 	public override bool OnPickup(Item item)
 	{

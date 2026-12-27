@@ -70,10 +70,12 @@ EN: {
 	}
 
 	Settings: {
-		Language: "Language: English (click for Türkçe)"
-		MessageOn: "New item message: on (click to turn off)"
-		MessageOff: "New item message: off (click to turn on)"
-		Key: "Open/close key: {0}"
+		Language: Language: English (click for Türkçe)
+		MessageOn: New item message: on (click to turn off)
+		MessageOff: New item message: off (click to turn on)
+		Key: Open/close key: {0}
+		KeyAssigned: Press K to open the item list. You can change the key under Settings > Controls.
+		KeyTaken: The K key is already in use. Choose a key for All Item Challenge under Settings > Controls.
 	}
 
 	Kind: {
@@ -157,7 +159,7 @@ TR: {
 		Title: İstatistikler
 		Copy: Metin olarak kopyala (paylaşmak için)
 		Copied: Kopyalandı! Ctrl+V ile istediğin yere yapıştır.
-		Percent: "%{0}"
+		Percent: %{0}
 		Duration: "{0} sa {1} dk"
 		DistanceValue: "{0} blok ({1} km)"
 		Items: Bulunan item
@@ -191,10 +193,12 @@ TR: {
 	}
 
 	Settings: {
-		Language: "Dil: Türkçe (English için tıkla)"
-		MessageOn: "Yeni item bildirimi: açık (kapatmak için tıkla)"
-		MessageOff: "Yeni item bildirimi: kapalı (açmak için tıkla)"
-		Key: "Açma/kapama tuşu: {0}"
+		Language: Dil: Türkçe (English için tıkla)
+		MessageOn: Yeni item bildirimi: açık (kapatmak için tıkla)
+		MessageOff: Yeni item bildirimi: kapalı (açmak için tıkla)
+		Key: Açma/kapama tuşu: {0}
+		KeyAssigned: Item listesini açmak için K tuşuna bas. Tuşu Ayarlar > Kontroller bölümünden değiştirebilirsin.
+		KeyTaken: K tuşu zaten kullanılıyor. All Item Challenge için Ayarlar > Kontroller bölümünden bir tuş seç.
 	}
 
 	Kind: {
