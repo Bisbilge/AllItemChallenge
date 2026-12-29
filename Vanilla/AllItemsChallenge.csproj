@@ -26,10 +26,10 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="*.cs" />
-    <Compile Include="..\AllItemsChallenge\CodexDatabase.cs;..\AllItemsChallenge\GameApi.cs;..\AllItemsChallenge\ItemTracker.cs;..\AllItemsChallenge\Loc.cs;..\AllItemsChallenge\NaturalSources.cs;..\AllItemsChallenge\PlayStats.cs;..\AllItemsChallenge\Stages.cs;..\AllItemsChallenge\WikiData.cs;..\AllItemsChallenge\UI\*.cs" LinkBase="Shared" />
+    <Compile Include="..\AllItemChallenge\CodexDatabase.cs;..\AllItemChallenge\GameApi.cs;..\AllItemChallenge\ItemTracker.cs;..\AllItemChallenge\Loc.cs;..\AllItemChallenge\NaturalSources.cs;..\AllItemChallenge\PlayStats.cs;..\AllItemChallenge\Stages.cs;..\AllItemChallenge\WikiData.cs;..\AllItemChallenge\UI\*.cs" LinkBase="Shared" />
     <EmbeddedResource Include="Data\wiki.json" LogicalName="Data/wiki.json" />
     <EmbeddedResource Include="Data\shops.json" LogicalName="Data/shops.json" />
-    <EmbeddedResource Include="..\AllItemsChallenge\Localization\en-US_Mods.AllItemsChallenge.hjson" LogicalName="Texts.hjson" />
+    <EmbeddedResource Include="..\AllItemChallenge\Localization\en-US_Mods.AllItemChallenge.hjson" LogicalName="Texts.hjson" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="Terraria"><HintPath>$(GameDir)\Terraria.exe</HintPath><Private>false</Private></Reference>

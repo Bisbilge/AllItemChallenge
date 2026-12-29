@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.ModLoader;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Development aid: enters a throwaway world, opens the codex and saves screenshots.</summary>
 public class UiTest : ModSystem

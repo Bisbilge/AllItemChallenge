@@ -9,7 +9,7 @@ using Terraria.Map;
 using Terraria.ModLoader;
 #endif
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 public enum SourceKind
 {

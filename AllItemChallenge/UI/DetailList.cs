@@ -9,7 +9,7 @@ using Terraria.GameContent.UI.Elements;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 /// <summary>Right column: sources, crafting tree and uses of the selected item, one entry per row.</summary>
 public class DetailList : ScrollArea

@@ -1,7 +1,7 @@
 using Terraria;
 using Terraria.Localization;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 public enum CodexLanguage { English, Turkish }
 
@@ -16,7 +16,7 @@ public static class Loc
 		#if VANILLA
 		return Texts.Get($"{language}.{key}", args);
 #else
-		return Language.GetTextValue($"Mods.AllItemsChallenge.{language}.{key}", args);
+		return Language.GetTextValue($"Mods.AllItemChallenge.{language}.{key}", args);
 #endif
 	}
 

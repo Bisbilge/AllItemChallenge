@@ -1,4 +1,4 @@
-# Builds AllItemsChallenge and installs it into tModLoader's Mods folder. Close tModLoader first.
+# Builds the mod and installs it into tModLoader's Mods folder. Close tModLoader first.
 $ErrorActionPreference = 'Stop'
 $tml = 'C:\Program Files (x86)\Steam\steamapps\common\tModLoader'
 $dotnet = Join-Path $tml 'dotnet\dotnet.exe'
@@ -13,7 +13,7 @@ if (-not (Test-Path $dotnet)) {
 }
 Push-Location $tml
 try {
-    & $dotnet tModLoader.dll -server -build (Join-Path $PSScriptRoot 'AllItemsChallenge') |
+    & $dotnet tModLoader.dll -server -build (Join-Path $PSScriptRoot 'AllItemChallenge') |
         Where-Object { $_ -match 'error|Compilation finished' -and $_ -notmatch 'CS1701' }
     $code = $LASTEXITCODE
 } finally { Pop-Location }

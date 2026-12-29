@@ -5,7 +5,7 @@ using Newtonsoft.Json.Linq;
 using Terraria;
 using Terraria.ID;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Facts the game does not expose as data, generated from terraria.wiki.gg by tools/build_data.py.</summary>
 public static class WikiData

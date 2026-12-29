@@ -7,7 +7,7 @@ A collection guide for Terraria that lists every item in boss order and shows wh
 | Download | For | Items |
 | --- | --- | --- |
 | **[AllItemsChallenge.exe](https://github.com/Bisbilge/AllItemsChallenge/releases/download/v0.2/AllItemsChallenge.exe)** | plain Terraria 1.4.5 and later, Windows (built against 1.4.6.2), test release | 6117 |
-| **[AllItemsChallenge.tmod](https://github.com/Bisbilge/AllItemsChallenge/releases/download/v0.2/AllItemsChallenge.tmod)** | tModLoader, based on Terraria 1.4.4.9 | 5389 |
+| **[AllItemChallenge.tmod](https://github.com/Bisbilge/AllItemsChallenge/releases/download/v0.2/AllItemChallenge.tmod)** | tModLoader, based on Terraria 1.4.4.9 | 5389 |
 
 Both files are also on the [releases page](https://github.com/Bisbilge/AllItemsChallenge/releases). The green **Code** button only gives the source code.
 
@@ -23,7 +23,7 @@ Both files are also on the [releases page](https://github.com/Bisbilge/AllItemsC
 
 ## tModLoader version
 
-1. Download [AllItemsChallenge.tmod](https://github.com/Bisbilge/AllItemsChallenge/releases/download/v0.2/AllItemsChallenge.tmod) and put it into `Documents\My Games\Terraria\tModLoader\Mods`.
+1. Download [AllItemChallenge.tmod](https://github.com/Bisbilge/AllItemsChallenge/releases/download/v0.2/AllItemChallenge.tmod) and put it into `Documents\My Games\Terraria\tModLoader\Mods`.
 2. Enable it in the game under **Workshop > Manage Mods**.
 
 ## Vanilla version
@@ -47,14 +47,16 @@ Vanilla version (needs the .NET 8 SDK, result in `Vanilla\dist`):
 
 ## Files
 
+`AllItemChallenge` (without the s) is the name the mod started with. tModLoader and the Steam Workshop recognise the mod by it, so its folder and `.tmod` keep it.
+
 | File | Purpose |
 | --- | --- |
-| `AllItemsChallenge/Stages.cs` | Boss order; stage of enemies, NPCs and conditions |
-| `AllItemsChallenge/NaturalSources.cs` | Hand-maintained sources (ores, dungeon, plants...) |
-| `AllItemsChallenge/CodexDatabase.cs` | Reads recipes/drops/shops from the game and computes stages |
-| `AllItemsChallenge/ItemTracker.cs`, `PlayStats.cs` | Found items and statistics |
-| `AllItemsChallenge/GameApi.cs` | Differences between tModLoader and plain Terraria |
-| `AllItemsChallenge/UI/`, `Localization/` | The window and its texts |
+| `AllItemChallenge/Stages.cs` | Boss order; stage of enemies, NPCs and conditions |
+| `AllItemChallenge/NaturalSources.cs` | Hand-maintained sources (ores, dungeon, plants...) |
+| `AllItemChallenge/CodexDatabase.cs` | Reads recipes/drops/shops from the game and computes stages |
+| `AllItemChallenge/ItemTracker.cs`, `PlayStats.cs` | Found items and statistics |
+| `AllItemChallenge/GameApi.cs` | Differences between tModLoader and plain Terraria |
+| `AllItemChallenge/UI/`, `Localization/` | The window and its texts |
 | `Vanilla/` | Launcher, saving and game hooks of the vanilla version; everything else is shared |
 | `tools/` | Downloads the wiki data and generates the data files, with the 1.4.4 / 1.4.5 differences |
 
@@ -64,6 +66,6 @@ Vanilla version (needs the .NET 8 SDK, result in `Vanilla\dist`):
 
 The code is under the [MIT License](LICENSE).
 
-The data taken from [terraria.wiki.gg](https://terraria.wiki.gg) (chest, fishing, container and enemy environment data) is **not**: it stays under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). That covers `AllItemsChallenge/Data/`, `Vanilla/Data/` and `tools/wiki-cache/`, and the copies of that data inside the downloads. It was shortened and rearranged for the mod.
+The data taken from [terraria.wiki.gg](https://terraria.wiki.gg) (chest, fishing, container and enemy environment data) is **not**: it stays under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). That covers `AllItemChallenge/Data/`, `Vanilla/Data/` and `tools/wiki-cache/`, and the copies of that data inside the downloads. It was shortened and rearranged for the mod.
 
 Terraria belongs to Re-Logic. This project is not affiliated with Re-Logic and contains none of the game's files.

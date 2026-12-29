@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 #endif
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>
 /// Progression order. An item's stage is the latest boss you must reach to be able to get it. The numbers leave room
@@ -139,7 +139,7 @@ public static class Stages
 		if (!ModLoader.TryGetMod("BossChecklist", out Mod checklist))
 			return;
 		try {
-			if (checklist.Call("GetBossInfoDictionary", ModContent.GetInstance<AllItemsChallenge>(), "1.6") is not Dictionary<string, Dictionary<string, object>> bosses)
+			if (checklist.Call("GetBossInfoDictionary", ModContent.GetInstance<AllItemChallenge>(), "1.6") is not Dictionary<string, Dictionary<string, object>> bosses)
 				return;
 			foreach (var boss in bosses.Values.OrderBy(b => Convert.ToSingle(b["progression"]))) {
 				var npcs = ((List<int>)boss["npcIDs"]).Where(npc => npc >= NPCID.Count).ToList();
@@ -159,7 +159,7 @@ public static class Stages
 			}
 		}
 		catch (Exception e) {
-			ModContent.GetInstance<AllItemsChallenge>().Logger.Warn("Boss Checklist could not be read", e);
+			ModContent.GetInstance<AllItemChallenge>().Logger.Warn("Boss Checklist could not be read", e);
 		}
 	}
 

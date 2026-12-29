@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <Import Project="C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets" />
   <PropertyGroup>
-    <AssemblyName>AllItemsChallenge</AssemblyName>
+    <AssemblyName>AllItemChallenge</AssemblyName>
   </PropertyGroup>
 </Project>

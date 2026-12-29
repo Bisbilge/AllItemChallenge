@@ -27,7 +27,7 @@ namespace System.Runtime.CompilerServices
 	static class IsExternalInit { }
 }
 
-namespace AllItemsChallenge
+namespace AllItemChallenge
 {
 	static class Polyfills
 	{

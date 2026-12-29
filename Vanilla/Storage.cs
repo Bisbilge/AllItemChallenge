@@ -7,7 +7,7 @@ using Newtonsoft.Json.Converters;
 using Terraria;
 using Terraria.IO;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Settings, kept in a text file next to the progress.</summary>
 public class CodexConfig

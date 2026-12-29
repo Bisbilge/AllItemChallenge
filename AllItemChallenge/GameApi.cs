@@ -8,7 +8,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 #endif
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>The few places where tModLoader and plain Terraria (built with VANILLA) differ.</summary>
 public static class GameApi

@@ -7,7 +7,7 @@ using Terraria;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 public enum FoundFilter { All, Missing, Found }
 

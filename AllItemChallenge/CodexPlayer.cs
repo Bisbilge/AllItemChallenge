@@ -3,7 +3,7 @@ using Terraria.GameInput;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Connects a character to its <see cref="ItemTracker"/> and saves it with the character.</summary>
 public class CodexPlayer : ModPlayer

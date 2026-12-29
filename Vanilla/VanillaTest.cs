@@ -7,9 +7,9 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.ID;
 using Terraria.IO;
-using AllItemsChallenge.UI;
+using AllItemChallenge.UI;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Development aid (built with DUMP): plays a throwaway character, checks what is counted and takes screenshots.</summary>
 static class VanillaTest

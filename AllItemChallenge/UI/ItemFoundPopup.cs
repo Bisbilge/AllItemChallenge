@@ -5,7 +5,7 @@ using Terraria;
 using Terraria.GameContent;
 using Terraria.UI;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 /// <summary>"New item found" message, shown where the game shows unlocked achievements.</summary>
 public class ItemFoundPopup : IInGameNotification

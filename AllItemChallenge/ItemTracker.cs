@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.Linq;
-using AllItemsChallenge.UI;
+using AllItemChallenge.UI;
 using Terraria;
 using Terraria.ID;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Remembers which items a character has ever owned, and its statistics.</summary>
 public class ItemTracker

@@ -3,14 +3,14 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Text;
-using AllItemsChallenge.UI;
+using AllItemChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameContent.Achievements;
 using Terraria.ID;
 using Terraria.Map;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>What a character has done: counted from the game's own achievement events, which exist in every version.</summary>
 public class PlayStats

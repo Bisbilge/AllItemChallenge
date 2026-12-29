@@ -5,7 +5,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 /// <summary>The item the player pinned, drawn next to the minimap: where it comes from and which ingredients are still missing.</summary>
 public static class PinnedRecipe

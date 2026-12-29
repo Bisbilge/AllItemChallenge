@@ -9,7 +9,7 @@ using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Starts the player's own, unmodified Terraria.exe with the mod loaded next to it.</summary>
 static class Launcher

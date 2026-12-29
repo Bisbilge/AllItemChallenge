@@ -1,9 +1,9 @@
 using Terraria;
 using Terraria.ModLoader;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
-public class AllItemsChallenge : Mod
+public class AllItemChallenge : Mod
 {
 	public override void Load()
 	{

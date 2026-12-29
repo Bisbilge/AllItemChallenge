@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 using Terraria.ID;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Development aid: writes the computed database to a text file (built only with -define DUMP).</summary>
 public static class Dump

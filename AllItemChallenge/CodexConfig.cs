@@ -2,7 +2,7 @@ using System.ComponentModel;
 using Terraria.ModLoader;
 using Terraria.ModLoader.Config;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 public class CodexConfig : ModConfig
 {

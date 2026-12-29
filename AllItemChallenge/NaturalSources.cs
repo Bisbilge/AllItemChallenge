@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>World-generated materials and other sources the game does not expose as data; maintained by hand.</summary>
 public static class NaturalSources

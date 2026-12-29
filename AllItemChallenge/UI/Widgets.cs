@@ -9,7 +9,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 public static class Render
 {

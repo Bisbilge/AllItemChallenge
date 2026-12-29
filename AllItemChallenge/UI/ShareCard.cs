@@ -7,7 +7,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.GameContent;
 
-namespace AllItemsChallenge.UI;
+namespace AllItemChallenge.UI;
 
 /// <summary>Turns a character's progress into a picture for sharing: saved as a file and copied, ready to paste.</summary>
 public static class ShareCard

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Reflection;
-using AllItemsChallenge.UI;
+using AllItemChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameInput;
@@ -11,7 +11,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.UI;
 
-namespace AllItemsChallenge;
+namespace AllItemChallenge;
 
 /// <summary>Runs the mod inside plain Terraria through the game's public events; no game code is changed.</summary>
 public class CodexSystem
