@@ -9,7 +9,7 @@ using Terraria.Map;
 using Terraria.ModLoader;
 #endif
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 public enum SourceKind
 {
@@ -35,6 +35,8 @@ public class ItemSource
 public class ItemEntry
 {
 	public int Type;
+	/// <summary>Name of the mod it belongs to, or <see cref="CodexDatabase.Game"/>.</summary>
+	public string Mod = CodexDatabase.Game;
 	public Stage Stage = Stage.Other;
 	/// <summary>Number of crafting steps on the earliest route; 0 when not crafted.</summary>
 	public int Depth;
@@ -49,6 +51,8 @@ public class ItemEntry
 
 public static class CodexDatabase
 {
+	/// <summary>Stands for the game itself among the mods.</summary>
+	public const string Game = "Terraria";
 	const int Unreachable = int.MaxValue;
 
 	static ItemEntry[] _entries;
@@ -58,10 +62,18 @@ public static class CodexDatabase
 	/// <summary>All collectible items, ordered by stage.</summary>
 	public static List<ItemEntry> Tracked { get; private set; } = new();
 
+	public static IEnumerable<ItemEntry> ItemsOf(string mod) => Tracked.Where(entry => entry.Mod == mod);
+
+	/// <summary>The game first, then every mod with collectible items.</summary>
+	public static List<string> Mods { get; private set; } = new();
+
 	static readonly HashSet<int> _tracked = new();
 
 	public static bool IsTracked(int type) => _tracked.Contains(type);
 
+#if DUMP
+	public static string BuiltWith;
+#endif
 	public static bool Ready => _entries != null;
 
 	/// <summary>An item that places the given tile, or 0.</summary>
@@ -75,6 +87,7 @@ public static class CodexDatabase
 		_cost = null;
 		_stationItems = null;
 		Tracked = new();
+		Mods = new();
 		_tracked.Clear();
 		WikiData.Clear();
 		Stages.Unload();
@@ -83,11 +96,17 @@ public static class CodexDatabase
 	/// <param name="read">Returns the contents of one of the mod's data files.</param>
 	public static void Build(Func<string, byte[]> read)
 	{
+#if DUMP
+		BuiltWith = $"{Recipe.numRecipes} recipes {Environment.StackTrace}";
+#endif
 		WikiData.Load(read);
 		_entries = new ItemEntry[GameApi.ItemCount];
 		for (int i = 0; i < _entries.Length; i++)
 			_entries[i] = new ItemEntry { Type = i };
 
+#if !VANILLA
+		Stages.LoadModBosses();
+#endif
 		AddRecipes();
 		AddNpcDrops();
 #if !VANILLA
@@ -110,6 +129,9 @@ public static class CodexDatabase
 
 		Tracked = _entries.Where(e => IsCollectible(e.Type))
 			.OrderBy(e => e.Stage).ThenBy(e => e.Type).ToList();
+		foreach (ItemEntry entry in Tracked)
+			entry.Mod = GameApi.ModOf(ContentSamples.ItemsByType[entry.Type]);
+		Mods = Tracked.Select(e => e.Mod).Distinct().OrderBy(mod => mod != Game).ThenBy(mod => mod).ToList();
 		_tracked.UnionWith(Tracked.Select(e => e.Type));
 	}
 
@@ -385,6 +407,9 @@ public static class CodexDatabase
 		foreach (ItemEntry entry in _entries) {
 			int cost = _cost[entry.Type];
 			entry.Stage = cost == Unreachable ? Stage.Other : (Stage)(cost / 1000);
+			// The game's own items stay under the game's own bosses, also when a mod changes how to get them.
+			if (entry.Type < ItemID.Count)
+				entry.Stage = Stages.GameStage(entry.Stage);
 			entry.Depth = cost == Unreachable ? 0 : cost % 1000;
 		}
 	}
@@ -466,6 +491,16 @@ public static class CodexDatabase
 	/// <summary>The recipe a crafting tree should follow first.</summary>
 	public static Recipe PreferredRecipe(ItemEntry entry) =>
 		entry.BestRecipe ?? (entry.Recipes.Count == 0 ? null : entry.Recipes.MinBy(RecipeCost));
+
+	public static int PreferredRecipeIndex(ItemEntry entry) => Math.Max(0, entry.Recipes.IndexOf(PreferredRecipe(entry)));
+
+	/// <summary>The first item after the given one, in list order and from the same mod, that is not found yet; starts over at the end.</summary>
+	public static ItemEntry NextMissing(int type, ISet<int> found)
+	{
+		List<ItemEntry> items = ItemsOf(Get(type).Mod).ToList();
+		int start = items.FindIndex(entry => entry.Type == type) + 1;
+		return items.Skip(start).Concat(items.Take(start)).FirstOrDefault(entry => !found.Contains(entry.Type));
+	}
 
 	public static string StationName(Recipe recipe)
 	{

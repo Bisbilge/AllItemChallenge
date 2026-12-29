@@ -1,7 +1,7 @@
 using Terraria;
 using Terraria.Localization;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 public enum CodexLanguage { English, Turkish }
 
@@ -16,7 +16,7 @@ public static class Loc
 		#if VANILLA
 		return Texts.Get($"{language}.{key}", args);
 #else
-		return Language.GetTextValue($"Mods.AllItemChallenge.{language}.{key}", args);
+		return Language.GetTextValue($"Mods.AllItemsChallenge.{language}.{key}", args);
 #endif
 	}
 
@@ -27,6 +27,6 @@ public static class Loc
 		Stage.Golem => Lang.GetNPCNameValue(Terraria.ID.NPCID.Golem),
 		Stage.Twins => Language.GetTextValue("Enemies.TheTwins"),
 		Stage.MoonLord => Language.GetTextValue("Enemies.MoonLord"),
-		_ => Lang.GetNPCNameValue(Stages.IconNpc[(int)stage])
+		_ => Stages.ModBosses.TryGetValue(stage, out var boss) ? boss.Name.ToString() : Lang.GetNPCNameValue(Stages.NpcOf(stage))
 	};
 }

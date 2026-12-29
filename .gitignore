@@ -4,5 +4,3 @@ obj/
 dist/
 .vs/
 *.user
-# Empty leftover of the old name
-ItemCodex/

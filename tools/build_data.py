@@ -1,7 +1,7 @@
 """Turns tools/wiki-cache into the compact wiki data used by the mod.
 
 The wiki describes the newest Terraria (1.4.5+), while tModLoader is still on 1.4.4.9, so two files are written:
-  AllItemChallenge/Data/wiki.json   for tModLoader, with the differences below undone
+  AllItemsChallenge/Data/wiki.json   for tModLoader, with the differences below undone
   Vanilla/Data/wiki.json            for Terraria 1.4.5+, including containers (bags, crates) that game does not expose
 """
 import html, json, re
@@ -100,7 +100,7 @@ def container_items(loot):
     return {row[0]: by_name[row[0]] for row in loot if row[0] in by_name and IN_GAME.search(row[0])}
 
 
-for folder, v144 in (("AllItemChallenge", True), ("Vanilla", False)):
+for folder, v144 in (("AllItemsChallenge", True), ("Vanilla", False)):
     out = ROOT.parent / folder / "Data" / "wiki.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     loot = loot_for(v144)

@@ -8,7 +8,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 #endif
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>The few places where tModLoader and plain Terraria (built with VANILLA) differ.</summary>
 public static class GameApi
@@ -20,6 +20,7 @@ public static class GameApi
 	public static int NpcCount => NPCID.Count;
 	public static bool Exists(Recipe recipe) => !recipe.createItem.IsAir;
 	public static bool IsPlaceholder(Item item) => false;
+	public static string ModOf(Item item) => CodexDatabase.Game;
 	public static int BannerOf(int npc) => BannerSystem.NPCtoBanner(npc);
 	public static int BannerItem(int banner) => BannerSystem.BannerToItem(banner);
 
@@ -50,6 +51,8 @@ public static class GameApi
 	public static bool Exists(Recipe recipe) => !recipe.Disabled && !recipe.createItem.IsAir;
 	/// <summary>tModLoader's own placeholder and contributor items.</summary>
 	public static bool IsPlaceholder(Item item) => item.ModItem?.Mod.Name == "ModLoader";
+	/// <summary>Name of the mod an item belongs to.</summary>
+	public static string ModOf(Item item) => item.ModItem?.Mod.DisplayNameClean ?? CodexDatabase.Game;
 	public static int BannerOf(int npc) => Item.NPCtoBanner(npc);
 	public static int BannerItem(int banner) => Item.BannerToItem(banner);
 	public static IEnumerable<int> Stations(Recipe recipe) => recipe.requiredTile.Where(tile => tile >= 0);

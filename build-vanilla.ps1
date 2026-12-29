@@ -1,4 +1,4 @@
-# Builds All Item Challenge for plain Terraria 1.4.5+ into Vanilla\dist. Needs the .NET 8 SDK and an installed Terraria.
+# Builds All Items Challenge for plain Terraria 1.4.5+ into Vanilla\dist. Needs the .NET 8 SDK and an installed Terraria.
 param([string]$GameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Terraria')
 $ErrorActionPreference = 'Stop'
 $project = Join-Path $PSScriptRoot 'Vanilla'
@@ -17,11 +17,11 @@ foreach ($name in 'ReLogic', 'Newtonsoft.Json') {
 }
 
 $dist = Join-Path $project 'dist'
-dotnet build (Join-Path $project 'AllItemChallenge.csproj') -c Release -v q --nologo -o $dist "-p:GameDir=$GameDir"
+dotnet build (Join-Path $project 'AllItemsChallenge.csproj') -c Release -v q --nologo -o $dist "-p:GameDir=$GameDir"
 if ($LASTEXITCODE -ne 0) { throw 'BUILD FAILED' }
 
 # Like Terraria.exe itself: let the 32-bit game use up to 4 GB of memory.
-$exe = Join-Path $dist 'AllItemChallenge.exe'
+$exe = Join-Path $dist 'AllItemsChallenge.exe'
 $bytes = [IO.File]::ReadAllBytes($exe)
 $flags = [BitConverter]::ToInt32($bytes, 60) + 22
 $bytes[$flags] = $bytes[$flags] -bor 0x20

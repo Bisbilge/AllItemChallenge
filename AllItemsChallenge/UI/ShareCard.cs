@@ -7,7 +7,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.GameContent;
 
-namespace AllItemChallenge.UI;
+namespace AllItemsChallenge.UI;
 
 /// <summary>Turns a character's progress into a picture for sharing: saved as a file and copied, ready to paste.</summary>
 public static class ShareCard
@@ -74,18 +74,18 @@ public static class ShareCard
 			return Path.Combine(shots, "card");
 #endif
 		string pictures = Environment.GetFolderPath(Environment.SpecialFolder.MyPictures);
-		return Path.Combine(pictures == "" ? Main.SavePath : pictures, "All Item Challenge");
+		return Path.Combine(pictures == "" ? Main.SavePath : pictures, "All Items Challenge");
 	}
 
 	static void Draw(SpriteBatch sb)
 	{
 		Player player = Main.LocalPlayer;
 		ItemTracker tracker = ItemTracker.Current;
-		var stages = CodexDatabase.Tracked.GroupBy(e => e.Stage).OrderBy(g => g.Key)
+		var stages = CodexDatabase.ItemsOf(CodexDatabase.Game).GroupBy(e => e.Stage).OrderBy(g => g.Key)
 			.Select(g => (Stage: g.Key, Found: g.Count(e => tracker.Found.Contains(e.Type)), Total: g.Count())).ToList();
 		int found = stages.Sum(s => s.Found), total = stages.Sum(s => s.Total);
 
-		Utils.DrawBorderStringBig(sb, "All Item Challenge", new Vector2(Margin, 30), Gold, 0.75f);
+		Utils.DrawBorderStringBig(sb, "All Items Challenge", new Vector2(Margin, 30), Gold, 0.75f);
 		string name = Render.Fit(player.name, 420, 1.5f);
 		Render.Text(sb, name, Width - Margin - Render.TextWidth(name, 1.5f), 56, Color.White, 1.5f);
 
@@ -118,7 +118,7 @@ public static class ShareCard
 		}
 
 		Render.Text(sb, Loc.T("Stats.ImageNote"), Margin, Height - 22, Dim, 0.75f);
-		const string credit = "Mod: All Item Challenge - bisbilge";
+		const string credit = "Mod: All Items Challenge - bisbilge";
 		Render.Text(sb, credit, Width - Margin - Render.TextWidth(credit, 0.75f), Height - 22, Dim, 0.75f);
 	}
 

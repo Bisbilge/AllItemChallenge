@@ -9,7 +9,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace AllItemChallenge.UI;
+namespace AllItemsChallenge.UI;
 
 public static class Render
 {
@@ -49,7 +49,7 @@ public static class Render
 	/// <summary>The map head of the stage's boss, if it has one.</summary>
 	public static void StageIcon(SpriteBatch sb, Stage stage, Vector2 center, float size)
 	{
-		int npc = Stages.IconNpc[(int)stage], head = npc > 0 ? NPCID.Sets.BossHeadTextures[npc] : -1;
+		int npc = Stages.NpcOf(stage), head = npc > 0 ? NPCID.Sets.BossHeadTextures[npc] : -1;
 		if (head < 0)
 			return;
 		Texture2D texture = TextureAssets.NpcHeadBoss[head].Value;
@@ -114,10 +114,17 @@ public abstract class ScrollArea : UIElement
 public class TextButton : UIElement
 {
 	readonly Func<string> _text;
+	readonly Func<bool> _selected;
 
-	public TextButton(Func<string> text, Action click)
+	public TextButton(Func<string> text, Action click, Action rightClick = null, Func<bool> selected = null)
 	{
 		_text = text;
+		_selected = selected;
+		if (rightClick != null)
+			OnRightClick += (_, _) => {
+				GameApi.Play(SoundID.MenuTick);
+				rightClick();
+			};
 		OnLeftClick += (_, _) => {
 			GameApi.Play(SoundID.MenuTick);
 			click();
@@ -128,6 +135,8 @@ public class TextButton : UIElement
 	{
 		Rectangle area = GetDimensions().ToRectangle();
 		Render.Box(sb, area, new Color(30, 40, 90) * 0.8f);
+		if (_selected?.Invoke() == true)
+			Render.Box(sb, area, Render.Selected);
 		if (IsMouseHovering)
 			Render.Box(sb, area, Render.Hover);
 		string text = Render.Fit(_text(), area.Width - 8, 0.85f);

@@ -1,24 +1,46 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Terraria;
 using Terraria.ID;
+#if !VANILLA
+using Terraria.ModLoader;
+#endif
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
-/// <summary>Progression order. An item's stage is the latest boss you must reach to be able to get it.</summary>
+/// <summary>
+/// Progression order. An item's stage is the latest boss you must reach to be able to get it. The numbers leave room
+/// between the game's own bosses for those of mods, see <see cref="Stages.ModBosses"/>.
+/// </summary>
 public enum Stage
 {
-	PreBoss, KingSlime, EyeOfCthulhu, EvilBoss, QueenBee, Skeletron, Deerclops, WallOfFlesh,
-	QueenSlime, Twins, Destroyer, SkeletronPrime, Plantera, Golem, DukeFishron, EmpressOfLight,
-	LunaticCultist, MoonLord, Other
+	PreBoss = 0, KingSlime = 1000, EyeOfCthulhu = 2000, EvilBoss = 3000, QueenBee = 4000, Skeletron = 5000,
+	Deerclops = 6000, WallOfFlesh = 7000, QueenSlime = 8000, Twins = 9000, Destroyer = 10000, SkeletronPrime = 11000,
+	Plantera = 12000, Golem = 13000, DukeFishron = 14000, EmpressOfLight = 15000, LunaticCultist = 16000, MoonLord = 17000,
+	Other = 18000
 }
 
 public static class Stages
 {
-	public const int Count = (int)Stage.Other + 1;
+	/// <summary>Distance between two of the game's own stages.</summary>
+	const int Step = 1000;
+
+	/// <summary>Position among the game's own stages.</summary>
+	public static int Index(Stage stage) => (int)stage / Step;
+
+	public static Stage FromIndex(int index) => (Stage)(index * Step);
+
+	/// <summary>The last of the game's own bosses up to a stage.</summary>
+	public static Stage GameStage(Stage stage) => FromIndex(Index(stage));
+
+	/// <summary>Bosses of other mods: name (a text that follows the game's language) and an NPC for the icon.</summary>
+	public static readonly Dictionary<Stage, (object Name, int Npc)> ModBosses = new();
 
 	/// <summary>NPC whose map head represents the stage (0 = none).</summary>
-	public static readonly int[] IconNpc = {
+	public static int NpcOf(Stage stage) => ModBosses.TryGetValue(stage, out var boss) ? boss.Npc : IconNpc[Index(stage)];
+
+	static readonly int[] IconNpc = {
 		0, NPCID.KingSlime, NPCID.EyeofCthulhu, NPCID.EaterofWorldsHead, NPCID.QueenBee, NPCID.SkeletronHead,
 		NPCID.Deerclops, NPCID.WallofFlesh, NPCID.QueenSlimeBoss, NPCID.Retinazer, NPCID.TheDestroyer,
 		NPCID.SkeletronPrime, NPCID.Plantera, NPCID.GolemHead, NPCID.DukeFishron, NPCID.HallowBoss,
@@ -48,7 +70,8 @@ public static class Stages
 
 	/// <summary>Whether killing this NPC means a boss was beaten, as opposed to one of its parts.</summary>
 	public static bool IsBossKill(int type) => Bosses.ContainsKey(type) && type is not (NPCID.Creeper or NPCID.SkeletronHand
-		or NPCID.WallofFleshEye or NPCID.GolemHead or NPCID.MoonLordHead or NPCID.MoonLordHand);
+		or NPCID.WallofFleshEye or NPCID.GolemHead or NPCID.MoonLordHead or NPCID.MoonLordHand)
+		|| type >= NPCID.Count && ContentSamples.NpcsByNetId[type].boss;
 
 	/// <summary>Enemies and town NPCs whose stage does not follow from their biome or hardmode flag.</summary>
 	static readonly Dictionary<int, Stage> Npcs = new() {
@@ -77,13 +100,16 @@ public static class Stages
 		("Dungeon", Stage.Skeletron, Stage.Plantera),
 	};
 
+	/// <summary>Bosses and event enemies of other mods, placed by the Boss Checklist mod if it is installed.</summary>
+	static readonly Dictionary<int, Stage> ModNpcs = new();
+
 	public static Stage OfNpc(int netId)
 	{
 		int type = NPCID.FromNetId(netId);
 		if (Bosses.TryGetValue(type, out Stage stage) || Npcs.TryGetValue(type, out stage))
 			return stage;
 		if (type >= NPCID.Count)
-			return Stage.Other;
+			return ModNpcs.GetValueOrDefault(type, Stage.Other);
 
 		WikiData.Npc info = WikiData.FindNpc(netId);
 		if (info == null)
@@ -102,6 +128,49 @@ public static class Stages
 #if VANILLA
 	public static void Unload() { }
 #else
+	/// <summary>Whether the Boss Checklist mod is there to tell the order of other mods' bosses.</summary>
+	public static bool HasBossChecklist => ModLoader.HasMod("BossChecklist");
+
+	/// <summary>Asks Boss Checklist for the bosses of other mods. It numbers them: 1 is King Slime, 18 the Moon Lord, mods are in between.</summary>
+	public static void LoadModBosses()
+	{
+		ModNpcs.Clear();
+		ModBosses.Clear();
+		if (!ModLoader.TryGetMod("BossChecklist", out Mod checklist))
+			return;
+		try {
+			if (checklist.Call("GetBossInfoDictionary", ModContent.GetInstance<AllItemsChallenge>(), "1.6") is not Dictionary<string, Dictionary<string, object>> bosses)
+				return;
+			foreach (var boss in bosses.Values.OrderBy(b => Convert.ToSingle(b["progression"]))) {
+				var npcs = ((List<int>)boss["npcIDs"]).Where(npc => npc >= NPCID.Count).ToList();
+				if (npcs.Count == 0)
+					continue;
+				Stage stage = OfProgression(Convert.ToSingle(boss["progression"]));
+				if ((string)boss["modSource"] == CodexDatabase.Game) {
+					stage = GameStage(stage);
+				}
+				else {
+					while (ModBosses.ContainsKey(stage) || stage == GameStage(stage))
+						stage++;
+					ModBosses[stage] = (boss["displayName"], npcs[0]);
+				}
+				foreach (int npc in npcs)
+					ModNpcs.TryAdd(npc, stage);
+			}
+		}
+		catch (Exception e) {
+			ModContent.GetInstance<AllItemsChallenge>().Logger.Warn("Boss Checklist could not be read", e);
+		}
+	}
+
+	/// <summary>16 is Betsy, who has no stage here; beyond the Moon Lord there is no upper limit.</summary>
+	static Stage OfProgression(float number) => (Stage)(int)(number switch {
+		< 16f => Math.Max(0f, number) * 1000f,
+		< 17f => 15900f + (number - 16f) * 90f,
+		< 18f => number * 1000f - 1000f,
+		_ => 17000f + Math.Min((number - 18f) * 25f, 900f)
+	});
+
 	static Dictionary<Condition, Stage> _conditions;
 
 	static Dictionary<Condition, Stage> Conditions => _conditions ??= new() {
@@ -144,7 +213,12 @@ public static class Stages
 
 	public static Stage OfCondition(Condition condition) => Conditions.GetValueOrDefault(condition, Stage.PreBoss);
 
-	public static void Unload() => _conditions = null;
+	public static void Unload()
+	{
+		_conditions = null;
+		ModBosses.Clear();
+		ModNpcs.Clear();
+	}
 #endif
 
 	/// <summary>Drop conditions have no shared registry, so they are matched by their type name.</summary>

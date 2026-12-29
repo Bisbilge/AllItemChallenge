@@ -1,0 +1,11 @@
+All Items Challenge tracks every item in the game: which ones you have found, where each one comes from, its full crafting tree, and the boss stage at which it becomes available.
+
+Statistics page: play time, deaths, blocks broken, enemies and bosses killed, items picked up and crafted, distance and progress per boss, with one click to copy it all as text or to share it as a picture.
+
+Keep an item on screen next to the minimap: its ingredients with how many you already have, or where it comes from. When you get it, the next missing item takes its place.
+
+Items of other mods are listed on their own tab. If the Boss Checklist mod is installed, their bosses are shown in order.
+
+Default key: K (press it while hovering an item to jump straight to that item).
+
+Chest, fishing and enemy environment data: terraria.wiki.gg (CC BY-NC-SA 4.0).

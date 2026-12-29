@@ -21,7 +21,7 @@ def fetch(table, fields, where):
         if where:
             q["where"] = where
         req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q),
-                                     headers={"User-Agent": "AllItemChallengeMod/0.1"})
+                                     headers={"User-Agent": "AllItemsChallengeMod/0.1"})
         data = json.load(urllib.request.urlopen(req, timeout=60))
         if "error" in data:
             raise SystemExit(data["error"])

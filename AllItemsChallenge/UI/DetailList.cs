@@ -9,7 +9,7 @@ using Terraria.GameContent.UI.Elements;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace AllItemChallenge.UI;
+namespace AllItemsChallenge.UI;
 
 /// <summary>Right column: sources, crafting tree and uses of the selected item, one entry per row.</summary>
 public class DetailList : ScrollArea
@@ -130,10 +130,21 @@ public class DetailList : ScrollArea
 		bool found = CodexUI.Player.Found.Contains(type);
 		_rows.Add(new Row { Text = Lang.GetItemNameValue(type), Icon = type, Color = Heading });
 		_rows.Add(new Row { Text = Loc.T("StageLine", Loc.StageName(entry.Stage)) + (entry.Estimated ? " " + Loc.T("Estimated") : "") });
+		if (entry.Mod != CodexDatabase.Game)
+			_rows.Add(new Row { Text = Loc.T("FromMod", entry.Mod) });
 		_rows.Add(new Row {
 			Text = Loc.T(found ? "IsFound" : "IsMissing"), Color = found ? Color.LightGreen : Color.Salmon,
 			Click = () => CodexUI.Player.ToggleFound(type)
 		});
+		ItemTracker tracker = CodexUI.Player;
+		int recipe = ChosenRecipe(entry);
+		bool pinned = tracker.Pinned == type && tracker.PinnedRecipe == recipe;
+		_rows.Add(new Row { Text = Loc.T(pinned ? "Unpin" : "Pin"), Color = pinned ? Color.LightGreen : Color.SkyBlue, Click = () => {
+			if (pinned)
+				tracker.Unpin();
+			else
+				tracker.Pin(type, recipe);
+		} });
 
 		AddHeading("Sources");
 		var sources = entry.Sources.Select(s => new Row {
@@ -143,7 +154,7 @@ public class DetailList : ScrollArea
 		if (sources.Count > 0)
 			AddLimited("sources", sources);
 		else
-			_rows.Add(new Row { Text = Loc.T(entry.Recipes.Count > 0 ? "OnlyCrafted" : "SeeWiki"), Color = Dim });
+			_rows.Add(new Row { Text = Loc.T(entry.Recipes.Count > 0 ? "OnlyCrafted" : entry.Mod == CodexDatabase.Game ? "SeeWiki" : "NoModData"), Color = Dim });
 
 		if (entry.Recipes.Count > 0) {
 			AddHeading("CraftTree");
@@ -182,7 +193,7 @@ public class DetailList : ScrollArea
 		path += "/" + type;
 		bool canExpand = entry.Recipes.Count > 0 && !ancestors.Contains(type) && depth < 12;
 		// Things that are found rather than made (wood, stone) start collapsed.
-		bool expanded = canExpand && _expanded.GetValueOrDefault(path, entry.BestRecipe != null && depth < 6);
+		bool expanded = canExpand && _expanded.GetValueOrDefault(path, (entry.BestRecipe != null || entry.Stage == Stage.Other) && depth < 6);
 
 		var node = new Row {
 			Text = (count > 1 ? count + "x " : "") + (groupName ?? Lang.GetItemNameValue(type)), Icon = type, Depth = depth, Tree = true,
@@ -199,8 +210,7 @@ public class DetailList : ScrollArea
 		if (!expanded)
 			return;
 
-		int preferred = entry.Recipes.IndexOf(CodexDatabase.PreferredRecipe(entry));
-		int choice = _recipeChoice.GetValueOrDefault(type, preferred);
+		int choice = ChosenRecipe(entry);
 		Recipe recipe = entry.Recipes[choice];
 		string station = CodexDatabase.StationName(recipe);
 		string text = station == "" ? Loc.T("ByHand") : Loc.T("Station", station);
@@ -223,7 +233,10 @@ public class DetailList : ScrollArea
 		ancestors.Remove(type);
 	}
 
-	static string Describe(ItemSource s)
+	int ChosenRecipe(ItemEntry entry) =>
+		_recipeChoice.TryGetValue(entry.Type, out int choice) ? choice : CodexDatabase.PreferredRecipeIndex(entry);
+
+	internal static string Describe(ItemSource s)
 	{
 		string amount = s.Quantity is "" or "1" ? "" : $" x{s.Quantity}";
 		string rate = s.Rate == "" ? "" : " " + s.Rate;

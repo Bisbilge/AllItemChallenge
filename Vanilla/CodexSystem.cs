@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Reflection;
-using AllItemChallenge.UI;
+using AllItemsChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameInput;
@@ -11,7 +11,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.UI;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Runs the mod inside plain Terraria through the game's public events; no game code is changed.</summary>
 public class CodexSystem
@@ -26,6 +26,9 @@ public class CodexSystem
 	static readonly FieldInfo Notifications = typeof(InGameNotificationsTracker).GetField("_notifications", Hidden);
 
 	readonly UserInterface _interface = new();
+#if DUMP
+	public bool IsOpen => _interface.CurrentState != null;
+#endif
 	internal CodexUI _ui;
 	ItemTracker _tracker;
 	PlayerFileData _file;
@@ -63,7 +66,7 @@ public class CodexSystem
 			Directory.CreateDirectory(Storage.Folder);
 			File.WriteAllText(Path.Combine(Storage.Folder, "error.txt"), $"{Main.versionNumber}\n{e}");
 			if (!Main.gameMenu)
-				Main.NewText("All Item Challenge stopped because of an error. See error.txt in " + Storage.Folder, 255, 120, 120);
+				Main.NewText("All Items Challenge stopped because of an error. See error.txt in " + Storage.Folder, 255, 120, 120);
 		}
 	}
 
@@ -168,7 +171,7 @@ public class CodexSystem
 
 	void AddLayer()
 	{
-		const string name = "AllItemChallenge: Codex";
+		const string name = "AllItemsChallenge: Codex";
 		if (Layers.GetValue(Main.instance) is not List<GameInterfaceLayer> layers || layers.Exists(layer => layer.Name == name))
 			return;
 		int index = layers.FindIndex(layer => layer.Name == "Vanilla: Mouse Text");
@@ -181,8 +184,10 @@ public class CodexSystem
 
 	void DrawInterface()
 	{
-		if (_interface.CurrentState == null)
+		if (_interface.CurrentState == null) {
+			PinnedRecipe.Draw(Main.spriteBatch);
 			return;
+		}
 		if (PlayerInput.Triggers.JustPressed.Inventory || Main.playerInventory) {
 			Main.playerInventory = false;
 			Close();

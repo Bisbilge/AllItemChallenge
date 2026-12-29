@@ -7,9 +7,9 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.ID;
 using Terraria.IO;
-using AllItemChallenge.UI;
+using AllItemsChallenge.UI;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Development aid (built with DUMP): plays a throwaway character, checks what is counted and takes screenshots.</summary>
 static class VanillaTest
@@ -127,6 +127,7 @@ static class VanillaTest
 		_draws++;
 		if (_clickStep == 0 && Clock.Elapsed.TotalSeconds > 4) {
 			Reset();
+			ItemTracker.Current.Pin(ItemID.AnkhShield, 0);
 			_clickStep = 1;
 		}
 		else if (_clickStep == 1 && Clock.Elapsed.TotalSeconds > 6) {
@@ -143,6 +144,8 @@ static class VanillaTest
 			var targets = system._ui.ClickTargets();
 			int index = _clickStep - 3;
 			if (index >= targets.Count) {
+				if (!PanelClicked())
+					return;
 				_mouse = null;
 				Capture("clicks");
 				ShareCard.Request(result => {
@@ -166,6 +169,32 @@ static class VanillaTest
 		}
 	}
 
+	static int _panelTick;
+
+	/// <summary>With the inventory open, a left click on the pinned recipe opens it and the X removes it at any time.</summary>
+	static bool PanelClicked()
+	{
+		CodexSystem system = CodexSystem.Instance;
+		int tick = _panelTick++;
+		_mouse = tick < 80 ? PinnedRecipe.Drawn.Center.ToVector2() : new Vector2(PinnedRecipe.Drawn.Right - 15, PinnedRecipe.Drawn.Y + 15);
+		_press = false;
+		if (tick is 0 or 40) {
+			system.Close();
+			Main.playerInventory = tick == 40;
+			ItemTracker.Current.Pin(ItemID.AnkhShield, 0);
+		}
+		_press = tick is >= 8 and < 13 or >= 48 and < 53 or >= 88 and < 93;
+		if (tick == 20)
+			Log($"panel, inventory closed: opened={system.IsOpen} (False expected)");
+		if (tick == 60) {
+			Log($"panel, left click: opened={system.IsOpen} item={system._ui.SelectedItem == ItemID.AnkhShield}");
+			system.Close();
+		}
+		if (tick == 100)
+			Log($"panel, X with inventory closed: removed={ItemTracker.Current.Pinned == 0}");
+		return tick >= 100;
+	}
+
 	static string _before;
 
 	static void World()
@@ -180,7 +209,7 @@ static class VanillaTest
 		if (_rounds == 2) {
 			// Entered for the second time: everything must have come back from the file.
 			if (_frame == 30) {
-				Log($"after rejoin: found={ItemTracker.Current.Found.Count} zombies={ItemTracker.Current.Stats["enemy/Zombie"]}");
+				Log($"after rejoin: pinned={ItemTracker.Current.Pinned} (8 expected) found={ItemTracker.Current.Found.Count} zombies={ItemTracker.Current.Stats["enemy/Zombie"]}");
 				File.WriteAllText(Folder + "/done.txt", "ok");
 			}
 			return;
@@ -214,8 +243,23 @@ static class VanillaTest
 			Capture("stats");
 			File.WriteAllText(Folder + "/stats.txt", ItemTracker.Current.Stats.ToText(player, ItemTracker.Current.Found));
 			system.Close();
+			Log(PinTest(player));
+			Log(NextTest());
+			ItemTracker.Current.Pin(ItemID.AnkhShield, 0);
 		}
-		if (_frame == 340) {
+		if (_frame == 350) {
+			Capture("pin");
+			Log("shows " + PinnedRecipe.Shown);
+			ItemTracker.Current.Pin(ItemID.SlimeStaff, 0);
+			Main.playerInventory = true;
+		}
+		if (_frame == 365)
+{
+			Capture("pin-inventory");
+			Log("shows " + PinnedRecipe.Shown);
+			ItemTracker.Current.Pin(ItemID.Torch, 0);
+		}
+		if (_frame == 370) {
 			Storage.Save(Main.ActivePlayerFileData, ItemTracker.Current);
 			Log($"file round trip={Same(ItemTracker.Current, Storage.Load(Main.ActivePlayerFileData))}");
 			_menu = 0;
@@ -242,6 +286,60 @@ static class VanillaTest
 			player.ApplyDamageToNPC(npc, 99999, 0f, 1, false);
 		}
 		Log($"broken={broken}");
+	}
+
+	/// <summary>Pins a recipe, gives part of its ingredients and checks what the panel counts; the last ones make it ready.</summary>
+	static string PinTest(Player player)
+	{
+		ItemTracker tracker = ItemTracker.Current;
+		ItemEntry entry = CodexDatabase.Get(ItemID.Torch);
+		Recipe recipe = entry.Recipes[0];
+		int wood = GameApi.Ingredients(recipe).Last().type;
+		var options = CodexDatabase.Options(recipe, wood).ToList();
+		int before = UI.PinnedRecipe.Owned(player, options);
+		player.inventory[30].SetDefaults(ItemID.Ebonwood);
+		player.inventory[30].stack = 7;
+		int inInventory = UI.PinnedRecipe.Owned(player, options) - before;
+		player.bank.item[0].SetDefaults(ItemID.Wood);
+		player.bank.item[0].stack = 3;
+		int closed = UI.PinnedRecipe.Owned(player, options) - before;
+		player.chest = -2;
+		int open = UI.PinnedRecipe.Owned(player, options) - before;
+		player.chest = -1;
+		tracker.Pin(ItemID.Torch, 1);
+		string saved = tracker.SavePin();
+		var copy = new ItemTracker();
+		copy.Load(tracker.SaveFound(), tracker.Stats.Save(), saved);
+		return $"pin: groups={options.Count} +7={inInventory} bank closed={closed} open={open} saved={saved} loaded={copy.Pinned}/{copy.PinnedRecipe} garbage={Garbage("x=1")}{Garbage("=")}{Garbage("Torch=-4")}{Garbage(null)}";
+	}
+
+	/// <summary>Finding the pinned item moves on to the next missing one, by hand or in the inventory, and starts over at the end.</summary>
+	static string NextTest()
+	{
+		var tracker = new ItemTracker();
+		var list = CodexDatabase.ItemsOf(CodexDatabase.Game).ToList();
+		tracker.Found.Add(list[11].Type);
+		tracker.Pin(list[10].Type, 0);
+		tracker.Mark(ContentSamples.ItemsByType[list[20].Type]);
+		bool stays = tracker.Pinned == list[10].Type;
+		tracker.Mark(ContentSamples.ItemsByType[list[10].Type]);
+		bool skips = tracker.Pinned == list[12].Type;
+		tracker.ToggleFound(list[12].Type);
+		bool byHand = tracker.Pinned == list[13].Type;
+		tracker.Pin(list[^1].Type, 0);
+		tracker.Mark(ContentSamples.ItemsByType[list[^1].Type]);
+		bool wraps = tracker.Pinned == list[0].Type;
+		foreach (ItemEntry entry in list.Skip(1))
+			tracker.Found.Add(entry.Type);
+		tracker.ToggleFound(list[0].Type);
+		return $"next: stays={stays} skips found={skips} by hand={byHand} wraps={wraps} all done={tracker.Pinned == 0}";
+	}
+
+	static int Garbage(string pin)
+	{
+		var tracker = new ItemTracker();
+		tracker.Load(new string[0], new string[0], pin);
+		return tracker.Pinned;
 	}
 
 	static void Dump()

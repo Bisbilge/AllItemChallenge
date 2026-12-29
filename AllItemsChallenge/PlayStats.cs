@@ -3,14 +3,14 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Text;
-using AllItemChallenge.UI;
+using AllItemsChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameContent.Achievements;
 using Terraria.ID;
 using Terraria.Map;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>What a character has done: counted from the game's own achievement events, which exist in every version.</summary>
 public class PlayStats
@@ -156,7 +156,7 @@ public class PlayStats
 		void Row(string key, string value) => lines.Add(new Line(Loc.T("Stats." + key), value));
 		void Heading(string key) => lines.Add(new Line(Loc.T("Stats." + key), "", true));
 
-		var tracked = CodexDatabase.Tracked;
+		var tracked = CodexDatabase.ItemsOf(CodexDatabase.Game).ToList();
 		int owned = tracked.Count(e => found.Contains(e.Type));
 		Row("Items", Share(owned, tracked.Count));
 		Row("PlayTime", Duration(Main.ActivePlayerFileData.GetPlayTime()));
@@ -179,6 +179,15 @@ public class PlayStats
 		AddTop(lines, "TopBosses", Bosses, NpcName, int.MaxValue);
 		AddTop(lines, "TopEnemies", Enemies, NpcName, Top);
 		AddTop(lines, "TopBlocks", Blocks, BlockName, Top);
+
+		if (CodexDatabase.Mods.Count > 1) {
+			Heading("ByMod");
+			foreach (string mod in CodexDatabase.Mods.Skip(1)) {
+				var items = CodexDatabase.ItemsOf(mod);
+				int have = items.Count(e => found.Contains(e.Type)), total = items.Count();
+				lines.Add(new Line(mod, $"{have} / {total} ({Percent(have, total)})"));
+			}
+		}
 
 		Heading("Progress");
 		foreach (var stage in tracked.GroupBy(e => e.Stage)) {
@@ -218,7 +227,7 @@ public class PlayStats
 	/// <summary>Plain text for pasting into a chat.</summary>
 	public string ToText(Player player, ISet<int> found)
 	{
-		var text = new StringBuilder($"All Item Challenge - {player.name}\n");
+		var text = new StringBuilder($"All Items Challenge - {player.name}\n");
 		foreach (Line line in Describe(player, found))
 			text.Append(line.Heading ? $"\n[{line.Text}]\n" : $"{line.Text}: {line.Value}\n");
 		return text.ToString().TrimEnd();

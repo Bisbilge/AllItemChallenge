@@ -7,7 +7,7 @@ using Newtonsoft.Json.Converters;
 using Terraria;
 using Terraria.IO;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Settings, kept in a text file next to the progress.</summary>
 public class CodexConfig
@@ -34,9 +34,10 @@ public static class Storage
 	{
 		public long PlayTime;
 		public List<string> Found = new(), Stats = new();
+		public string Pin = "";
 	}
 
-	public static string Folder => Path.Combine(Program.SavePath, "AllItemChallenge");
+	public static string Folder => Path.Combine(Program.SavePath, "AllItemsChallenge");
 
 	static string PathOf(PlayerFileData file) => Path.Combine(Folder, "Players", Path.GetFileNameWithoutExtension(file.Path) + ".json");
 
@@ -53,12 +54,12 @@ public static class Storage
 			File.Copy(path, Path.ChangeExtension(path, DateTime.Now.ToString("yyyyMMddHHmmss") + ".old"), true);
 			return tracker;
 		}
-		tracker.Load(progress.Found, progress.Stats);
+		tracker.Load(progress.Found, progress.Stats, progress.Pin);
 		return tracker;
 	}
 
 	public static void Save(PlayerFileData file, ItemTracker tracker) =>
-		Write(PathOf(file), new Progress { PlayTime = file.GetPlayTime().Ticks, Found = tracker.SaveFound(), Stats = tracker.Stats.Save() });
+		Write(PathOf(file), new Progress { PlayTime = file.GetPlayTime().Ticks, Found = tracker.SaveFound(), Stats = tracker.Stats.Save(), Pin = tracker.SavePin() });
 
 	/// <summary>Null when the file does not exist; an unreadable one is set aside rather than overwritten.</summary>
 	public static T Read<T>(string path) where T : class

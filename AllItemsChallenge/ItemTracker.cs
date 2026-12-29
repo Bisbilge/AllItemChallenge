@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.Linq;
-using AllItemChallenge.UI;
+using AllItemsChallenge.UI;
 using Terraria;
 using Terraria.ID;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Remembers which items a character has ever owned, and its statistics.</summary>
 public class ItemTracker
@@ -21,6 +21,28 @@ public class ItemTracker
 	ItemFoundPopup _popup;
 	bool _silent;
 	int _timer;
+
+	/// <summary>Item shown next to the minimap, or 0, and which of its recipes.</summary>
+	public int Pinned { get; private set; }
+	public int PinnedRecipe { get; private set; }
+
+	public void Pin(int type, int recipe)
+	{
+		(Pinned, PinnedRecipe) = (type, recipe);
+		Version++;
+	}
+
+	public void Unpin() => Pin(0, 0);
+
+	/// <summary>Once the pinned item is found, the next missing one of the list takes its place.</summary>
+	void PinNext()
+	{
+		ItemEntry next = CodexDatabase.NextMissing(Pinned, Found);
+		if (next == null)
+			Unpin();
+		else
+			Pin(next.Type, CodexDatabase.PreferredRecipeIndex(next));
+	}
 
 	/// <summary>Changes whenever <see cref="Found"/> does.</summary>
 	public int Version { get; private set; }
@@ -91,21 +113,29 @@ public class ItemTracker
 		if (!Found.Add(type))
 			return;
 		Version++;
+		if (type == Pinned)
+			PinNext();
 		if (!_silent && CodexDatabase.IsTracked(type))
 			_unannounced.Add(type);
 	}
 
 	public void ToggleFound(int type)
 	{
-		if (!Found.Remove(type))
-			Found.Add(type);
+		if (!Found.Remove(type) && Found.Add(type) && type == Pinned)
+			PinNext();
 		Version++;
 	}
 
 	public List<string> SaveFound() => Found.Select(ItemID.Search.GetName).Concat(_unknown).ToList();
 
-	public void Load(IEnumerable<string> found, IEnumerable<string> stats)
+	public string SavePin() => Pinned > 0 ? ItemID.Search.GetName(Pinned) + "=" + PinnedRecipe : "";
+
+	public void Load(IEnumerable<string> found, IEnumerable<string> stats, string pin)
 	{
+		Unpin();
+		int split = pin?.LastIndexOf('=') ?? -1;
+		if (split > 0 && ItemID.Search.TryGetId(pin.Substring(0, split), out int pinned) && int.TryParse(pin.Substring(split + 1), out int recipe) && recipe >= 0)
+			Pin(pinned, recipe);
 		Found.Clear();
 		_unknown.Clear();
 		foreach (string name in found) {

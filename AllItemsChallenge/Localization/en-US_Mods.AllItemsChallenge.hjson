@@ -1,6 +1,6 @@
 EN: {
 	PreBoss: Pre-Boss
-	OtherStage: Other / Modded
+	OtherStage: Other
 	NewItem: New Item Found!
 	AndMore: (+{0} more)
 	AllItems: All items
@@ -21,6 +21,12 @@ EN: {
 	Sources: How to get it
 	OnlyCrafted: Only by crafting
 	SeeWiki: No source data; see the Terraria wiki
+	NoModData: The mod gives no source for this item
+	FromMod: Mod: {0}
+	Pin: Show next to the minimap
+	Unpin: Shown next to the minimap (click to remove)
+	PinOpen: Click to open it in the list
+	PinClose: Remove
 	SeedOnly: special seed
 	CraftTree: Crafting tree
 	UsedIn: Used in {0} recipes
@@ -32,15 +38,21 @@ EN: {
 	Altar: Demon / Crimson Altar
 	AnyEnemy: any enemy
 
+	Mods: {
+		Tab: Mods
+		Checklist: Boss order comes from the Boss Checklist mod.
+		NoChecklist: Install the Boss Checklist mod to see mod bosses in order.
+	}
+
 	Stats: {
 		Title: Statistics
 		Copy: Copy as text (to share)
 		Copied: Copied! Paste it anywhere with Ctrl+V.
 		Image: Share as a picture
-		ImageCopied: "Copied! Paste it with Ctrl+V. Also saved in Pictures\\All Item Challenge."
-		ImageSaved: "Saved in Pictures\\All Item Challenge."
-		ImageFailed: "The picture could not be made: {0}"
-		ImageNote: "* counted since the mod was added"
+		ImageCopied: Copied! Paste it with Ctrl+V. Also saved in Pictures\All Items Challenge.
+		ImageSaved: Saved in Pictures\All Items Challenge.
+		ImageFailed: The picture could not be made: {0}
+		ImageNote: * counted since the mod was added
 		Percent: "{0}%"
 		Duration: "{0} h {1} min"
 		DistanceValue: "{0} blocks ({1} km)"
@@ -63,6 +75,7 @@ EN: {
 		TopEnemies: Most killed enemies
 		TopBlocks: Most broken blocks
 		Progress: Items by boss stage
+		ByMod: Items by mod
 	}
 
 	Near: {
@@ -80,7 +93,7 @@ EN: {
 		MessageOff: New item message: off (click to turn on)
 		Key: Open/close key: {0}
 		KeyAssigned: Press K to open the item list. You can change the key under Settings > Controls.
-		KeyTaken: The K key is already in use. Choose a key for All Item Challenge under Settings > Controls.
+		KeyTaken: The K key is already in use. Choose a key for All Items Challenge under Settings > Controls.
 	}
 
 	Kind: {
@@ -128,7 +141,7 @@ EN: {
 
 TR: {
 	PreBoss: Boss Öncesi
-	OtherStage: Diğer / Modlu
+	OtherStage: Diğer
 	NewItem: Yeni Item Bulundu!
 	AndMore: (+{0} tane daha)
 	AllItems: Tüm itemler
@@ -149,6 +162,12 @@ TR: {
 	Sources: Nasıl elde edilir
 	OnlyCrafted: Sadece üretilerek
 	SeeWiki: Kaynak bilgisi yok; Terraria wiki'ye bak
+	NoModData: Mod bu itemin kaynağını bildirmiyor
+	FromMod: Mod: {0}
+	Pin: Haritanın yanında göster
+	Unpin: Haritanın yanında gösteriliyor (kaldırmak için tıkla)
+	PinOpen: Listede açmak için tıkla
+	PinClose: Kaldır
 	SeedOnly: özel seed
 	CraftTree: Üretim ağacı
 	UsedIn: "{0} tarifte kullanılıyor"
@@ -160,15 +179,21 @@ TR: {
 	Altar: Demon / Crimson Altar
 	AnyEnemy: herhangi bir düşman
 
+	Mods: {
+		Tab: Modlar
+		Checklist: Boss sırası Boss Checklist modundan alınır.
+		NoChecklist: Mod bosslarını sırayla görmek için Boss Checklist modunu yükle.
+	}
+
 	Stats: {
 		Title: İstatistikler
 		Copy: Metin olarak kopyala (paylaşmak için)
 		Copied: Kopyalandı! Ctrl+V ile istediğin yere yapıştır.
 		Image: Görsel olarak paylaş
-		ImageCopied: "Kopyalandı! Ctrl+V ile yapıştır. Resimler\\All Item Challenge klasörüne de kaydedildi."
-		ImageSaved: "Resimler\\All Item Challenge klasörüne kaydedildi."
-		ImageFailed: "Görsel hazırlanamadı: {0}"
-		ImageNote: "* mod eklendiğinden beri sayılan"
+		ImageCopied: Kopyalandı! Ctrl+V ile yapıştır. Resimler\All Items Challenge klasörüne de kaydedildi.
+		ImageSaved: Resimler\All Items Challenge klasörüne kaydedildi.
+		ImageFailed: Görsel hazırlanamadı: {0}
+		ImageNote: * mod eklendiğinden beri sayılan
 		Percent: %{0}
 		Duration: "{0} sa {1} dk"
 		DistanceValue: "{0} blok ({1} km)"
@@ -191,6 +216,7 @@ TR: {
 		TopEnemies: En çok kesilen düşmanlar
 		TopBlocks: En çok kırılan bloklar
 		Progress: Boss aşamasına göre itemler
+		ByMod: Moda göre itemler
 	}
 
 	Near: {
@@ -208,7 +234,7 @@ TR: {
 		MessageOff: Yeni item bildirimi: kapalı (açmak için tıkla)
 		Key: Açma/kapama tuşu: {0}
 		KeyAssigned: Item listesini açmak için K tuşuna bas. Tuşu Ayarlar > Kontroller bölümünden değiştirebilirsin.
-		KeyTaken: K tuşu zaten kullanılıyor. All Item Challenge için Ayarlar > Kontroller bölümünden bir tuş seç.
+		KeyTaken: K tuşu zaten kullanılıyor. All Items Challenge için Ayarlar > Kontroller bölümünden bir tuş seç.
 	}
 
 	Kind: {
@@ -258,7 +284,7 @@ Keybinds.OpenCodex.DisplayName: Open item list
 
 Configs: {
 	CodexConfig: {
-		DisplayName: All Item Challenge
+		DisplayName: All Items Challenge
 
 		Language: {
 			Label: Language / Dil

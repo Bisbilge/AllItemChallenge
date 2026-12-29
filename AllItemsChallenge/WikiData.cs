@@ -5,7 +5,7 @@ using Newtonsoft.Json.Linq;
 using Terraria;
 using Terraria.ID;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Facts the game does not expose as data, generated from terraria.wiki.gg by tools/build_data.py.</summary>
 public static class WikiData
@@ -59,7 +59,7 @@ public static class WikiData
 				Containers[name] = id;
 		foreach (JToken row in JArray.Parse(Text(read("Data/shops.json"))))
 			if (NPCID.Search.TryGetId((string)row[0], out int npc) && ItemID.Search.TryGetId((string)row[1], out int id))
-				Shops.Add(new ItemSource { Npc = npc, RequiredItem = id, Stage = (Stage)(int)row[2], Rate = (string)row[3], Details = (string)row[4] });
+				Shops.Add(new ItemSource { Npc = npc, RequiredItem = id, Stage = Stages.FromIndex((int)row[2]), Rate = (string)row[3], Details = (string)row[4] });
 #endif
 	}
 

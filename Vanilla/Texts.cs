@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Reads the mod's texts from the same file tModLoader uses (a simple subset of Hjson).</summary>
 public static class Texts

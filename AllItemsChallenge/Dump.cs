@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 using Terraria.ID;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Development aid: writes the computed database to a text file (built only with -define DUMP).</summary>
 public static class Dump
@@ -27,7 +27,7 @@ public static class Dump
 		if (path == null)
 			return;
 		var rows = CodexDatabase.Tracked.SelectMany(e => e.Sources.Where(s => s.Kind == SourceKind.Shop && s.Npc > 0).Select(s =>
-			new object[] { NPCID.Search.GetName(s.Npc), ItemID.Search.GetName(e.Type), (int)s.Stage, s.Rate, s.Details }));
+			new object[] { NPCID.Search.GetName(s.Npc), ItemID.Search.GetName(e.Type), Stages.Index(s.Stage), s.Rate, s.Details }));
 		File.WriteAllText(path, Newtonsoft.Json.JsonConvert.SerializeObject(rows));
 	}
 }

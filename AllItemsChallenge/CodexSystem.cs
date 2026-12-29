@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using AllItemChallenge.UI;
+using AllItemsChallenge.UI;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameInput;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 public class CodexSystem : ModSystem
 {
@@ -18,7 +18,7 @@ public class CodexSystem : ModSystem
 
 	public static void Notify(IInGameNotification message) => InGameNotificationsTracker.AddNotification(message);
 	/// <summary>Keeps the mouse wheel from changing the selected item this frame.</summary>
-	public static void LockScroll() => PlayerInput.LockVanillaMouseScroll("AllItemChallenge/Codex");
+	public static void LockScroll() => PlayerInput.LockVanillaMouseScroll("AllItemsChallenge/Codex");
 
 	public static ModKeybind ToggleKey { get; private set; }
 
@@ -41,12 +41,15 @@ public class CodexSystem : ModSystem
 	/// </summary>
 	internal static void AssignDefaultKey()
 	{
-		string marker = Path.Combine(Main.SavePath, "AllItemChallenge", "key-assigned.txt");
+		string marker = Path.Combine(Main.SavePath, "AllItemsChallenge", "key-assigned.txt");
 		if (File.Exists(marker))
 			return;
-		List<string> keys = ToggleKey.GetAssignedKeys(InputMode.Keyboard);
+		var bindings = PlayerInput.CurrentProfile.InputModes[InputMode.Keyboard].KeyStatus;
+		// The game adds the keys of mods when it first reads the input; until then, leave it for the next world.
+		if (!bindings.TryGetValue($"{Instance.Mod.Name}/OpenCodex", out List<string> keys))
+			return;
 		if (keys.Count == 0) {
-			bool taken = PlayerInput.CurrentProfile.InputModes[InputMode.Keyboard].KeyStatus.Values.Any(used => used.Contains("K"));
+			bool taken = bindings.Values.Any(used => used.Contains("K"));
 			if (taken) {
 				Main.NewText(Loc.T("Settings.KeyTaken"), Color.Gold);
 			}
@@ -129,8 +132,10 @@ public class CodexSystem : ModSystem
 		int index = layers.FindIndex(layer => layer.Name == "Vanilla: Mouse Text");
 		if (index < 0)
 			return;
-		layers.Insert(index, new LegacyGameInterfaceLayer("AllItemChallenge: Codex", () => {
-			if (_interface?.CurrentState != null && _lastUpdate != null)
+		layers.Insert(index, new LegacyGameInterfaceLayer("AllItemsChallenge: Codex", () => {
+			if (_interface?.CurrentState == null)
+				PinnedRecipe.Draw(Main.spriteBatch);
+			else if (_lastUpdate != null)
 				_interface.Draw(Main.spriteBatch, _lastUpdate);
 			return true;
 		}, InterfaceScaleType.UI));

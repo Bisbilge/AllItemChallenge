@@ -3,7 +3,7 @@ using Terraria.GameInput;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Connects a character to its <see cref="ItemTracker"/> and saves it with the character.</summary>
 public class CodexPlayer : ModPlayer
@@ -38,7 +38,8 @@ public class CodexPlayer : ModPlayer
 	{
 		tag["found"] = Tracker.SaveFound();
 		tag["stats"] = Tracker.Stats.Save();
+		tag["pin"] = Tracker.SavePin();
 	}
 
-	public override void LoadData(TagCompound tag) => Tracker.Load(tag.GetList<string>("found"), tag.GetList<string>("stats"));
+	public override void LoadData(TagCompound tag) => Tracker.Load(tag.GetList<string>("found"), tag.GetList<string>("stats"), tag.GetString("pin"));
 }

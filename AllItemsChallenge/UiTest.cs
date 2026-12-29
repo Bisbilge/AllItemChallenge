@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.ModLoader;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Development aid: enters a throwaway world, opens the codex and saves screenshots.</summary>
 public class UiTest : ModSystem
@@ -31,7 +31,7 @@ public class UiTest : ModSystem
 		string folder = Environment.GetEnvironmentVariable("ITEMCODEX_SHOTS");
 		try {
 			if (Main.gameMenu) {
-				if (++_menuFrames == 60) {
+				if (Main.menuMode == 0 && ++_menuFrames == 60) {
 					string glyphs = "ğĞşŞıİöüçÖÜÇ–×";
 					File.WriteAllText(folder + "/glyphs.txt", string.Concat(glyphs.Where(c => !FontAssets.MouseText.Value.IsCharacterSupported(c))));
 					var player = new Player { name = "Test" };
@@ -40,6 +40,9 @@ public class UiTest : ModSystem
 					Main.LoadWorlds();
 					Main.SelectPlayer(Main.PlayerList[0]);
 					Main.WorldList[0].SetAsActive();
+					CodexSystem.AssignDefaultKey();
+					// Done by the game itself as soon as its window has the focus.
+					typeof(Terraria.GameInput.PlayerInput).GetMethod("ReInitialize", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic).Invoke(null, null);
 					WorldGen.playWorld();
 				}
 				return;
@@ -112,8 +115,14 @@ public class UiTest : ModSystem
 				if (shot >= Items.Length) {
 					if (_frames < 500)
 						return;
+					if (_frames > 510) {
+						ModsTest(folder, system, (_frames - 510) / 40);
+						return;
+					}
 					File.AppendAllText(folder + "/checks.txt", $"search zenith={system._ui.SearchCount("zenith")} empty={system._ui.SearchCount("qqqq")} all={system._ui.SearchCount("")}\n");
-					File.WriteAllText(folder + "/done.txt", "ok");
+					system.Close();
+					File.AppendAllText(folder + "/checks.txt", PinTest(Main.LocalPlayer) + "\n" + NextTest() + "\n");
+					ItemTracker.Current.Pin(ItemID.AnkhShield, 0);
 					return;
 				}
 				Capture($"{folder}/shot{shot}.png");
@@ -122,6 +131,60 @@ public class UiTest : ModSystem
 		catch (Exception e) {
 			File.WriteAllText(folder + "/error.txt", e.ToString());
 		}
+	}
+
+	/// <summary>Pins a recipe, gives part of its ingredients and checks what the panel counts; the last ones make it ready.</summary>
+	static string PinTest(Player player)
+	{
+		ItemTracker tracker = ItemTracker.Current;
+		ItemEntry entry = CodexDatabase.Get(ItemID.Torch);
+		Recipe recipe = entry.Recipes[0];
+		int wood = GameApi.Ingredients(recipe).Last().type;
+		var options = CodexDatabase.Options(recipe, wood).ToList();
+		int before = UI.PinnedRecipe.Owned(player, options);
+		player.inventory[30].SetDefaults(ItemID.Ebonwood);
+		player.inventory[30].stack = 7;
+		int inInventory = UI.PinnedRecipe.Owned(player, options) - before;
+		player.bank.item[0].SetDefaults(ItemID.Wood);
+		player.bank.item[0].stack = 3;
+		int closed = UI.PinnedRecipe.Owned(player, options) - before;
+		player.chest = -2;
+		int open = UI.PinnedRecipe.Owned(player, options) - before;
+		player.chest = -1;
+		tracker.Pin(ItemID.Torch, 1);
+		string saved = tracker.SavePin();
+		var copy = new ItemTracker();
+		copy.Load(tracker.SaveFound(), tracker.Stats.Save(), saved);
+		return $"pin: groups={options.Count} +7={inInventory} bank closed={closed} open={open} saved={saved} loaded={copy.Pinned}/{copy.PinnedRecipe} garbage={Garbage("x=1")}{Garbage("=")}{Garbage("Torch=-4")}{Garbage(null)}";
+	}
+
+	/// <summary>Finding the pinned item moves on to the next missing one, by hand or in the inventory, and starts over at the end.</summary>
+	static string NextTest()
+	{
+		var tracker = new ItemTracker();
+		var list = CodexDatabase.ItemsOf(CodexDatabase.Game).ToList();
+		tracker.Found.Add(list[11].Type);
+		tracker.Pin(list[10].Type, 0);
+		tracker.Mark(ContentSamples.ItemsByType[list[20].Type]);
+		bool stays = tracker.Pinned == list[10].Type;
+		tracker.Mark(ContentSamples.ItemsByType[list[10].Type]);
+		bool skips = tracker.Pinned == list[12].Type;
+		tracker.ToggleFound(list[12].Type);
+		bool byHand = tracker.Pinned == list[13].Type;
+		tracker.Pin(list[^1].Type, 0);
+		tracker.Mark(ContentSamples.ItemsByType[list[^1].Type]);
+		bool wraps = tracker.Pinned == list[0].Type;
+		foreach (ItemEntry entry in list.Skip(1))
+			tracker.Found.Add(entry.Type);
+		tracker.ToggleFound(list[0].Type);
+		return $"next: stays={stays} skips found={skips} by hand={byHand} wraps={wraps} all done={tracker.Pinned == 0}";
+	}
+
+	static int Garbage(string pin)
+	{
+		var tracker = new ItemTracker();
+		tracker.Load(new string[0], new string[0], pin);
+		return tracker.Pinned;
 	}
 
 	/// <summary>Breaks real tiles and kills real enemies through the game's own methods, then checks what was counted.</summary>
@@ -149,6 +212,40 @@ public class UiTest : ModSystem
 		copy.Load(stats.Save());
 		File.WriteAllText(folder + "/stats.txt", $"broken={broken} same after reload={copy.Save().OrderBy(l => l).SequenceEqual(stats.Save().OrderBy(l => l))}\n"
 			+ string.Join("\n", stats.Save()) + "\n\n" + text);
+	}
+
+	/// <summary>With other mods installed: their tab, the order of their bosses and the pinned recipe in the game.</summary>
+	void ModsTest(string folder, CodexSystem system, int step)
+	{
+		var names = CodexDatabase.Mods;
+		if (step == 1) {
+			Capture(folder + "/pin.png");
+			ItemTracker.Current.Pin(ItemID.Torch, 0);
+			Main.playerInventory = true;
+		}
+		else if (step == 2) {
+			Capture(folder + "/pin-inventory.png");
+			Main.playerInventory = false;
+			File.AppendAllText(folder + "/checks.txt", $"mods={string.Join(",", names)} recipes={Recipe.numRecipes} built with={CodexDatabase.BuiltWith}\n" + string.Join("\n", CodexDatabase.Tracked.Where(e => e.Mod != CodexDatabase.Game)
+				.Select(e => $"  {e.Mod}/{Lang.GetItemNameValue(e.Type)}: {Loc.StageName(e.Stage)} ({(int)e.Stage}) {string.Join(" | ", e.Sources.Select(s => $"{s.Kind} {s.Name} {s.Rate} {s.Details}"))}"))
+				+ $"\n  Zenith stays: {CodexDatabase.Get(ItemID.Zenith).Stage}\n");
+			system.Toggle(names.Count > 1 ? ItemID.Search.GetId("CodexTestMod/LateSword") : ItemID.Wood);
+		}
+		else if (step == 3) {
+			Capture(folder + "/mods.png");
+			CodexConfig.Current.Language = CodexLanguage.English;
+			system._ui.ShowMod(0);
+		}
+		else if (step == 4) {
+			Capture(folder + "/tab-game.png");
+			int type = names.Count > 1 ? ItemID.Search.GetId("CodexTestMod/WoodThing") : ItemID.Torch;
+			var tracker = ItemTracker.Current;
+			tracker.Found.Remove(type);
+			tracker.Pin(type, 0);
+			tracker.Mark(new Item(type));
+			File.AppendAllText(folder + "/checks.txt", $"next mod item={Lang.GetItemNameValue(tracker.Pinned)}\n");
+			File.WriteAllText(folder + "/done.txt", "ok");
+		}
 	}
 
 	static void Capture(string path)

@@ -9,7 +9,7 @@ using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-namespace AllItemChallenge;
+namespace AllItemsChallenge;
 
 /// <summary>Starts the player's own, unmodified Terraria.exe with the mod loaded next to it.</summary>
 static class Launcher
@@ -23,7 +23,7 @@ static class Launcher
 		try {
 			string folder = FindGame();
 			if (folder == null) {
-				Fail("Terraria was not found. Put AllItemChallenge.exe into the folder that contains Terraria.exe and start it from there.");
+				Fail("Terraria was not found. Put AllItemsChallenge.exe into the folder that contains Terraria.exe and start it from there.");
 				return 1;
 			}
 			Directory.SetCurrentDirectory(folder);
@@ -40,7 +40,7 @@ static class Launcher
 		}
 	}
 
-	static void Fail(string message) => MessageBox.Show(message, "All Item Challenge", MessageBoxButtons.OK, MessageBoxIcon.Error);
+	static void Fail(string message) => MessageBox.Show(message, "All Items Challenge", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
 	static string FindGame()
 	{
