@@ -11,6 +11,17 @@ A collection guide for Terraria that lists every item in boss order and shows wh
 
 Both files are also on the [releases page](https://github.com/Bisbilge/AllItemsChallenge/releases). The green **Code** button only gives the source code.
 
+## Screenshots
+
+![Item list and the crafting tree of Night's Edge](images/1-crafting-tree.png)
+
+| | |
+| --- | --- |
+| ![Ingredients shown next to the minimap](images/2-next-to-minimap.png) | ![Where the Slime Staff drops](images/3-where-to-find.png) |
+| ![Statistics page](images/4-statistics.png) | ![Statistics shared as a picture](images/5-share-card.png) |
+
+Taken in the tModLoader version, in a test world with example progress.
+
 ## Features
 
 - **K**: open/close the window. Press it while hovering an item to jump to that item.
